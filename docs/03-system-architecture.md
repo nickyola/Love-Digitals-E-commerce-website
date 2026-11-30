@@ -1,8 +1,9 @@
-Chapter 3: System Architecture and Technology Stack
+
+# Chapter 3: System Architecture and Technology Stack
 
 ← Back to Main README
 
-3.1 Introduction
+## 3.1 Introduction
 
 This chapter explains the overall architecture of Laurelite Importation Hub, the technologies used to build it and how the different components communicate.
 
@@ -10,60 +11,66 @@ I designed the application using a client-server architecture, separating the fr
 
 This structure makes the application easier to maintain, troubleshoot and expand as new features are introduced.
 
-3.2 High-Level System Architecture
+## 3.2 High-Level System Architecture
 
 The application consists of the following major components:
 
-1. Frontend application: Handles the user interface and customer interactions.
-2. Backend application: Processes requests, applies business logic and communicates with external services.
-3. Database: Stores application data and manages relationships between records.
-4. External integrations: Support payments, authentication, email delivery and media storage.
-5. Real-time communication: Supports messaging and live communication features.
-6. Cloud infrastructure: Hosts and serves the production application.
+- Frontend application: Handles the user interface and customer interactions.
+- Backend application: Processes requests, applies business logic and communicates with external services.
+- Database: Stores application data and manages relationships between records.
+- External integrations: Support payments, authentication, email delivery and media storage.
+- Real-time communication: Supports messaging and live communication features.
+- Cloud infrastructure: Hosts and serves the production application.
 
-Architecture Overview
+### Architecture Overview
 
-                    USERS
-                      |
-                      v
-             Laurelite Website
-                React + Vite
-                      |
-                      v
-               HTTPS / API
-                      |
-                      v
-              Nginx / Backend
-                      |
-                      v
-             Node.js + Express
-                      |
-        +-------------+-------------+
-        |             |             |
-        v             v             v
-     MongoDB       Paystack      Cloudinary
-     Atlas         Payments      Media Storage
-        |
-        |
-        v
-   Application Data
-        Additional Services
-        - Google OAuth
-        - Email Services
-        - Socket.IO
-        - Datadog Monitoring
+```text
+                USERS
+                  |
+                  v
+         Laurelite Website
+            React + Vite
+                  |
+                  v
+           HTTPS / API
+                  |
+                  v
+          Nginx / Backend
+                  |
+                  v
+         Node.js + Express
+                  |
+    +-------------+-------------+
+    |             |             |
+    v             v             v
+ MongoDB       Paystack      Cloudinary
+ Atlas         Payments      Media Storage
+    |
+    v
+Application Data
 
-3.3 Frontend Technology Stack
+Additional Services:
+- Google OAuth
+- Email Services
+- Socket.IO
+- Datadog Monitoring
+```
+
+
+![Laurelite System Architecture](Architecture.jpg)
+
+*Figure 3.1: High-Level Architecture of Laurelite Importation Hub.*
+## 3.3 Frontend Technology Stack
 
 The frontend is responsible for rendering the application interface and providing the interactions customers and administrators use.
 
-3.3.1 React
+### 3.3.1 React
 
 I used React to build the user interface.
 
 The application is organised into reusable components, pages, contexts and supporting services. This makes it easier to maintain shared functionality and update individual sections without rebuilding the entire interface.
 
-3.3.2 Vite
+### 3.3.2 Vite
 
 Vite serves as the frontend development and build tool.
 
@@ -71,120 +78,138 @@ It provides the development environment and generates the production build used 
 
 The production build is generated with:
 
+```bash
 npm run build
+```
 
-The resulting dist directory contains the files served by Nginx.
+The resulting `dist` directory contains the files served by Nginx.
 
-3.3.3 React Router DOM
+### 3.3.3 React Router DOM
 
-React Router DOM handles navigation between the application’s pages and protected sections.
+React Router DOM handles navigation between the application's pages and protected sections.
 
-3.3.4 Other Frontend Libraries
+### 3.3.4 Other Frontend Libraries
 
 Additional frontend dependencies include:
 
-* React Icons for interface icons.
-* Recharts for charts and dashboard visualisations.
-* Socket.IO Client for real-time communication.
-* Google OAuth integration for Google authentication.
-* Axios for HTTP requests.
+- React Icons for interface icons.
+- Recharts for charts and dashboard visualisations.
+- Socket.IO Client for real-time communication.
+- Google OAuth integration for Google authentication.
+- Axios for HTTP requests.
 
-3.4 Backend Technology Stack
+## 3.4 Backend Technology Stack
 
-The backend handles the application’s business logic, API requests, authentication, database operations and integrations.
+The backend handles the application's business logic, API requests, authentication, database operations and integrations.
 
-3.4.1 Node.js
+### 3.4.1 Node.js
 
 Node.js provides the JavaScript runtime environment used to execute the backend application.
 
-3.4.2 Express.js
+### 3.4.2 Express.js
 
 Express.js provides the backend framework used to define API routes, middleware and request handlers.
 
-3.4.3 Mongoose
+### 3.4.3 Mongoose
 
 Mongoose provides the object data modelling layer for MongoDB.
 
 It allows the application to define schemas, validate data, manage relationships and perform database operations.
 
-3.4.4 Backend Supporting Libraries
+### 3.4.4 Backend Supporting Libraries
 
 Other backend dependencies include:
 
-Library	Purpose
-Axios	HTTP requests and external API communication
-JSON Web Token	Authentication tokens
-bcryptjs	Password hashing
-Nodemailer	Email delivery
-Multer	File upload handling
-Cloudinary Storage	Cloud media uploads
-Socket.IO	Real-time communication
-node-cron	Scheduled background tasks
-Helmet	HTTP security headers
-Morgan	HTTP request logging
-CORS	Cross-origin request configuration
-dotenv	Environment variable management
-google-auth-library	Google authentication verification
+| Library | Purpose |
+|---|---|
+| Axios | HTTP requests and external API communication |
+| JSON Web Token | Authentication tokens |
+| bcryptjs | Password hashing |
+| Nodemailer | Email delivery |
+| Multer | File upload handling |
+| Cloudinary | Cloud media uploads |
+| Socket.IO | Real-time communication |
+| node-cron | Scheduled background tasks |
+| Helmet | HTTP security headers |
+| Morgan | HTTP request logging |
+| CORS | Cross-origin request configuration |
+| dotenv | Environment variable management |
+| google-auth-library | Google authentication verification |
 
-3.5 Database Technology
+## 3.5 Database Technology
 
-MongoDB Atlas
+### MongoDB Atlas
 
-I selected MongoDB as the application’s database because it provides a flexible document-oriented structure suitable for the different data requirements of an e-commerce platform.
+I selected MongoDB as the application's database because it provides a flexible document-oriented structure suitable for the different data requirements of an e-commerce platform.
 
 The application uses MongoDB Atlas as its managed database service.
+![MongoDB Atlas](MongoDB.jpg)
 
-Mongoose Data Models
+*Figure 3.2: MongoDB Atlas Database Infrastructure.*
+
+### Mongoose Data Models
 
 Mongoose models define how important application records are stored and validated.
 
 The database contains models for areas such as:
 
-* Users.
-* Products.
-* Categories.
-* Shopping carts.
-* Orders.
-* Wallets.
-* Wallet transactions.
-* Refunds.
-* Conversations.
-* Messages.
-* Notifications.
-* Administrative activities.
-* Store settings.
+- Users.
+- Products.
+- Categories.
+- Shopping carts.
+- Orders.
+- Wallets.
+- Wallet transactions.
+- Refunds.
+- Conversations.
+- Messages.
+- Notifications.
+- Administrative activities.
+- Store settings.
 
 The detailed database design is covered in Chapter 6.
 
-3.6 External Services and Integrations
+## 3.6 External Services and Integrations
 
 The platform uses external services to support functionality that would otherwise require additional infrastructure.
 
-3.6.1 Paystack
+### 3.6.1 Paystack
+![Paystack Integration](Paystack.jpg)
+
+*Figure 3.5: Paystack Payment Integration.*
 
 Paystack handles online payment processing.
 
 The integration supports order payments, wallet funding, payment verification and supported refund operations.
 
-3.6.2 Cloudinary
+### 3.6.2 Cloudinary
+![Cloudinary Media Storage](Cloudinary.jpg)
 
+*Figure 3.6: Cloudinary Media Management and Storage.*
 Cloudinary provides cloud-based image and media storage for the application.
 
-3.6.3 Google OAuth
+### 3.6.3 Google OAuth
 
+![Google OAuth](Google.jpg)
+
+*Figure 3.7: Google Authentication Configuration.*
 Google authentication allows customers to sign in using their Google accounts.
 
-3.6.4 Email Services
+### 3.6.4 Email Services
 
 Nodemailer handles application email functionality, including authentication-related messages and other supported notifications.
 
 Mailtrap was used during email integration testing.
 
-3.6.5 Socket.IO
+### 3.6.5 Socket.IO
 
-Socket.IO provides the real-time communication layer used by the application’s messaging functionality.
+![Socket.IO Communication](Socket.jpg)
 
-3.7 Real-Time Communication Architecture
+*Figure 3.8: Real-Time Communication Infrastructure.*
+
+Socket.IO provides the real-time communication layer used by the application's messaging functionality.
+
+## 3.7 Real-Time Communication Architecture
 
 The application uses Socket.IO on both the backend and frontend.
 
@@ -192,103 +217,124 @@ The backend manages socket connections, identifies connected users and supports 
 
 The implementation includes:
 
-* User connection and disconnection handling.
-* Online-user tracking.
-* User and administrator communication rooms.
-* Message events.
-* Typing indicators.
+- User connection and disconnection handling.
+- Online-user tracking.
+- User and administrator communication rooms.
+- Message events.
+- Typing indicators.
 
 The frontend uses Socket.IO Client to communicate with the backend in real time.
 
-3.8 Cloud Infrastructure and Deployment Technologies
+## 3.8 Cloud Infrastructure and Deployment Technologies
 
 The production application is hosted on Amazon Web Services.
 
 The infrastructure includes:
 
-3.8.1 Amazon EC2
+### 3.8.1 Amazon EC2
+![AWS EC2 Infrastructure](EC2.jpg)
 
+*Figure 3.3: Amazon EC2 Instances Hosting the Frontend and Backend Applications.*
 Amazon EC2 provides the virtual server environments used to host the frontend and backend applications.
 
-3.8.2 Amazon VPC
+### 3.8.2 Amazon VPC
+![AWS VPC](VPC.jpg)
+
+*Figure 3.10: AWS Virtual Private Cloud Configuration.*
 
 A Virtual Private Cloud provides the network environment in which the EC2 instances operate.
 
-3.8.3 Security Groups
+### 3.8.3 Security Groups
+![AWS Security Groups](Security.jpg)
+
+*Figure 3.11: AWS Security Group Network Access Configuration.*
 
 Security Groups control network traffic allowed to reach the cloud instances.
 
-3.8.4 Ubuntu
+### 3.8.4 Ubuntu
 
 Ubuntu is used as the server operating system.
 
-3.8.5 Nginx
+### 3.8.5 Nginx
+![Nginx Configuration](Nginx.jpg)
+
+*Figure 3.12: Nginx Web Server and Reverse Proxy Configuration.*
 
 Nginx handles frontend static file delivery and backend reverse proxy configuration.
 
-3.8.6 PM2
+### 3.8.6 PM2
 
+![PM2 Process Management](PM2.jpg)
+
+*Figure 3.13: PM2 Backend Process Management.*
 PM2 manages the Node.js backend process and supports process monitoring and restarts.
 
-3.8.7 Certbot and Let’s Encrypt
+### 3.8.7 Certbot and Let's Encrypt
 
-Certbot and Let’s Encrypt provide SSL certificate management for HTTPS connections.
+![SSL Certificates](SSL.jpg)
 
-3.8.8 Domain and DNS
+*Figure 3.14: SSL Certificate Configuration.*
+
+Certbot and Let's Encrypt provide SSL certificate management for HTTPS connections.
+
+### 3.8.8 Domain and DNS
 
 The application domain is managed through Namecheap DNS configuration.
 
-3.9 Development and Engineering Tools
+## 3.9 Development and Engineering Tools
 
 The following tools supported the development process:
 
-Tool	Purpose
-Visual Studio Code	Code editing and development
-Git	Version control
-GitHub	Source code repository
-npm	Package management
-Postman	API testing
-MobaXterm	SSH access and server administration
-ESLint	JavaScript code analysis
-Datadog	Application and infrastructure monitoring
+| Tool | Purpose |
+|---|---|
+| Visual Studio Code | Code editing and development |
+| Git | Version control |
+| GitHub | Source code repository |
+| npm | Package management |
+| Postman | API testing |
+| MobaXterm | SSH access and server administration |
+| ESLint | JavaScript code analysis |
+| Datadog | Application and infrastructure monitoring |
 
-3.10 Monitoring and Operational Visibility
+## 3.10 Monitoring and Operational Visibility
+![Datadog Monitoring](Datadog.jpg)
 
+*Figure 3.4: Application and Infrastructure Monitoring with Datadog.*
 Datadog was used during the monitoring setup to collect application and infrastructure metrics and logs.
 
 Slack and email alert integrations were also configured to support operational notifications.
 
 Monitoring helps identify performance issues and provides visibility into the behaviour of the deployed application.
 
-3.11 Search Engine Optimisation Infrastructure
+## 3.11 Search Engine Optimisation Infrastructure
 
 The production website includes SEO-related configuration such as:
 
-* Page titles and meta descriptions.
-* Canonical URL metadata.
-* Open Graph metadata.
-* robots.txt.
-* sitemap.xml.
-* Google Search Console verification and sitemap submission.
+- Page titles and meta descriptions.
+- Canonical URL metadata.
+- Open Graph metadata.
+- `robots.txt`.
+- `sitemap.xml`.
+- Google Search Console verification and sitemap submission.
 
 These improvements are covered in detail in Chapter 10.
 
-3.12 Architecture Considerations
+## 3.12 Architecture Considerations
 
 The architecture separates responsibilities between the frontend, backend, database and external services.
 
 This provides several advantages:
 
-* Independent frontend and backend deployment.
-* Reusable application components.
-* Centralised API processing.
-* Structured database management.
-* Integration with external services.
-* Easier maintenance and future expansion.
+- Independent frontend and backend deployment.
+- Reusable application components.
+- Centralised API processing.
+- Structured database management.
+- Integration with external services.
+- Easier maintenance and future expansion.
 
 The architecture provides a foundation for growth, although larger-scale capacity and performance will require continued monitoring and testing.
 
-3.13 Conclusion
+## 3.13 Conclusion
 
 The system architecture brings together frontend engineering, backend development, database management, external integrations and cloud infrastructure.
 
@@ -296,6 +342,7 @@ Each technology was selected to support a specific responsibility within the app
 
 Understanding how these components work together is important when maintaining, troubleshooting or extending Laurelite Importation Hub.
 
-⸻
+---
 
 ← Previous: Business Requirements | Back to Main README | Next: Frontend Architecture →
+
