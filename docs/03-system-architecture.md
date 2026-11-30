@@ -70,11 +70,15 @@ The frontend is responsible for rendering the application interface and providin
 
 ### 3.3.1 React
 
+![React Logo](React.svg)
+
 I used React to build the user interface.
 
 The application is organised into reusable components, pages, contexts and supporting services. This makes it easier to maintain shared functionality and update individual sections without rebuilding the entire interface.
 
 ### 3.3.2 Vite
+
+![Vite Logo](Vite.svg)
 
 Vite serves as the frontend development and build tool.
 
@@ -112,9 +116,13 @@ The backend handles the application's business logic, API requests, authenticati
 
 ### 3.4.1 Node.js
 
+![Node.js Logo](Nodejs.svg)
+
 Node.js provides the JavaScript runtime environment used to execute the backend application.
 
 ### 3.4.2 Express.js
+
+![Express.js Logo](Express.svg)
 
 Express.js provides the backend framework used to define API routes, middleware and request handlers.
 
