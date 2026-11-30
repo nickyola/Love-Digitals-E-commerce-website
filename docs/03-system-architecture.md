@@ -62,6 +62,10 @@ Additional Services:
 *Figure 3.1: High-Level Architecture of Laurelite Importation Hub.*
 ## 3.3 Frontend Technology Stack
 
+![Laurelite Frontend](Home.jpg.JPG)
+
+*Figure 3.2: Laurelite Frontend Application.*
+
 The frontend is responsible for rendering the application interface and providing the interactions customers and administrators use.
 
 ### 3.3.1 React
@@ -99,6 +103,10 @@ Additional frontend dependencies include:
 - Axios for HTTP requests.
 
 ## 3.4 Backend Technology Stack
+
+![Laurelite Backend Server](Backend.jpg)
+
+*Figure 3.3: Backend Application Running on the Production Server.*
 
 The backend handles the application's business logic, API requests, authentication, database operations and integrations.
 
@@ -190,7 +198,7 @@ Cloudinary provides cloud-based image and media storage for the application.
 
 ### 3.6.3 Google OAuth
 
-![Google OAuth](Google.JPG)
+![Google OAuth](Google-cloud.JPG)
 
 *Figure 3.7: Google Authentication Configuration.*
 Google authentication allows customers to sign in using their Google accounts.
@@ -238,14 +246,14 @@ The infrastructure includes:
 Amazon EC2 provides the virtual server environments used to host the frontend and backend applications.
 
 ### 3.8.2 Amazon VPC
-![AWS VPC](VPC.JPG)
+![AWS VPC](VPC.jpg)
 
 *Figure 3.10: AWS Virtual Private Cloud Configuration.*
 
 A Virtual Private Cloud provides the network environment in which the EC2 instances operate.
 
 ### 3.8.3 Security Groups
-![AWS Security Groups](Security.JPG)
+![AWS Security Groups](Security.jpg)
 
 *Figure 3.11: AWS Security Group Network Access Configuration.*
 
@@ -264,7 +272,7 @@ Nginx handles frontend static file delivery and backend reverse proxy configurat
 
 ### 3.8.6 PM2
 
-![PM2 Process Management](PM2.JPG)
+![PM2 Process Management](PM2.jpg)
 
 *Figure 3.13: PM2 Backend Process Management.*
 PM2 manages the Node.js backend process and supports process monitoring and restarts.
