@@ -70,7 +70,7 @@ The frontend is responsible for rendering the application interface and providin
 
 ### 3.3.1 React
 
-![React Logo](React.svg)
+![React Logo](React.svg.png)
 
 I used React to build the user interface.
 
@@ -78,7 +78,7 @@ The application is organised into reusable components, pages, contexts and suppo
 
 ### 3.3.2 Vite
 
-![Vite Logo](Vite.svg)
+![Vite Logo](Vite.svg.png)
 
 Vite serves as the frontend development and build tool.
 
@@ -116,13 +116,13 @@ The backend handles the application's business logic, API requests, authenticati
 
 ### 3.4.1 Node.js
 
-![Node.js Logo](Nodejs.svg)
+![Node.js Logo](Nodejs.svg.png)
 
 Node.js provides the JavaScript runtime environment used to execute the backend application.
 
 ### 3.4.2 Express.js
 
-![Express.js Logo](Express.svg)
+![Express.js Logo](Express.svg.png)
 
 Express.js provides the backend framework used to define API routes, middleware and request handlers.
 
@@ -272,7 +272,7 @@ Security Groups control network traffic allowed to reach the cloud instances.
 Ubuntu is used as the server operating system.
 
 ### 3.8.5 Nginx
-![Nginx Configuration](Nginx.JPG)
+![Nginx Configuration](Nginx.jpg)
 
 *Figure 3.12: Nginx Web Server and Reverse Proxy Configuration.*
 
