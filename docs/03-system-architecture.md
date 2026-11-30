@@ -57,7 +57,7 @@ Additional Services:
 ```
 
 
-![Laurelite System Architecture](Architecture.jpg)
+![Laurelite System Architecture](Architecture.PNG)
 
 *Figure 3.1: High-Level Architecture of Laurelite Importation Hub.*
 ## 3.3 Frontend Technology Stack
@@ -143,7 +143,7 @@ Other backend dependencies include:
 I selected MongoDB as the application's database because it provides a flexible document-oriented structure suitable for the different data requirements of an e-commerce platform.
 
 The application uses MongoDB Atlas as its managed database service.
-![MongoDB Atlas](MongoDB.jpg)
+![MongoDB Atlas](Mongodb.JPG)
 
 *Figure 3.2: MongoDB Atlas Database Infrastructure.*
 
@@ -174,7 +174,7 @@ The detailed database design is covered in Chapter 6.
 The platform uses external services to support functionality that would otherwise require additional infrastructure.
 
 ### 3.6.1 Paystack
-![Paystack Integration](Paystack.jpg)
+![Paystack Integration](Paystack.JPG)
 
 *Figure 3.5: Paystack Payment Integration.*
 
@@ -183,14 +183,14 @@ Paystack handles online payment processing.
 The integration supports order payments, wallet funding, payment verification and supported refund operations.
 
 ### 3.6.2 Cloudinary
-![Cloudinary Media Storage](Cloudinary.jpg)
+![Cloudinary Media Storage](Cloudinary.JPG)
 
 *Figure 3.6: Cloudinary Media Management and Storage.*
 Cloudinary provides cloud-based image and media storage for the application.
 
 ### 3.6.3 Google OAuth
 
-![Google OAuth](Google.jpg)
+![Google OAuth](Google.JPG)
 
 *Figure 3.7: Google Authentication Configuration.*
 Google authentication allows customers to sign in using their Google accounts.
@@ -203,7 +203,7 @@ Mailtrap was used during email integration testing.
 
 ### 3.6.5 Socket.IO
 
-![Socket.IO Communication](Socket.jpg)
+![Socket.IO Communication](Socket.io.JPG)
 
 *Figure 3.8: Real-Time Communication Infrastructure.*
 
@@ -232,20 +232,20 @@ The production application is hosted on Amazon Web Services.
 The infrastructure includes:
 
 ### 3.8.1 Amazon EC2
-![AWS EC2 Infrastructure](EC2.jpg)
+![AWS EC2 Infrastructure](EC2.JPG)
 
 *Figure 3.3: Amazon EC2 Instances Hosting the Frontend and Backend Applications.*
 Amazon EC2 provides the virtual server environments used to host the frontend and backend applications.
 
 ### 3.8.2 Amazon VPC
-![AWS VPC](VPC.jpg)
+![AWS VPC](VPC.JPG)
 
 *Figure 3.10: AWS Virtual Private Cloud Configuration.*
 
 A Virtual Private Cloud provides the network environment in which the EC2 instances operate.
 
 ### 3.8.3 Security Groups
-![AWS Security Groups](Security.jpg)
+![AWS Security Groups](Security.JPG)
 
 *Figure 3.11: AWS Security Group Network Access Configuration.*
 
@@ -256,7 +256,7 @@ Security Groups control network traffic allowed to reach the cloud instances.
 Ubuntu is used as the server operating system.
 
 ### 3.8.5 Nginx
-![Nginx Configuration](Nginx.jpg)
+![Nginx Configuration](Nginx.JPG)
 
 *Figure 3.12: Nginx Web Server and Reverse Proxy Configuration.*
 
@@ -264,14 +264,14 @@ Nginx handles frontend static file delivery and backend reverse proxy configurat
 
 ### 3.8.6 PM2
 
-![PM2 Process Management](PM2.jpg)
+![PM2 Process Management](PM2.JPG)
 
 *Figure 3.13: PM2 Backend Process Management.*
 PM2 manages the Node.js backend process and supports process monitoring and restarts.
 
 ### 3.8.7 Certbot and Let's Encrypt
 
-![SSL Certificates](SSL.jpg)
+![SSL Certificates](SSL.JPG)
 
 *Figure 3.14: SSL Certificate Configuration.*
 
@@ -297,7 +297,7 @@ The following tools supported the development process:
 | Datadog | Application and infrastructure monitoring |
 
 ## 3.10 Monitoring and Operational Visibility
-![Datadog Monitoring](Datadog.jpg)
+![Datadog Monitoring](Datadog.JPG)
 
 *Figure 3.4: Application and Infrastructure Monitoring with Datadog.*
 Datadog was used during the monitoring setup to collect application and infrastructure metrics and logs.
