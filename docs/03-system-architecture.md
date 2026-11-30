@@ -279,7 +279,7 @@ PM2 manages the Node.js backend process and supports process monitoring and rest
 
 ### 3.8.7 Certbot and Let's Encrypt
 
-![SSL Certificates](SSL.JPG)
+![SSL Certificates](SSL.jpg)
 
 *Figure 3.14: SSL Certificate Configuration.*
 
