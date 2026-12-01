@@ -245,7 +245,7 @@ DNS configuration connects these domain names to their respective hosting enviro
 
 This allows customers to access the website through the main domain while the frontend communicates with the backend through the API subdomain.
 
-![Namecheap Advanced DNS Host Records](Namecheap-DNS-Records.PNG)
+![Namecheap Advanced DNS Host Records](namecheap-advanced-dns-records.PNG)
 
 *Figure 9.8: Namecheap Advanced DNS host records used in domain configuration and management.*
 
