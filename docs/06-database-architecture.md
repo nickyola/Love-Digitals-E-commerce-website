@@ -29,7 +29,7 @@ It allows me to define schemas, apply validation rules, manage references betwee
 
 The application uses MongoDB Atlas as its managed database service.
 
-![Database Configuration](Config.jpg)
+![Database Configuration](Config.JPG)
 
 *Figure 6.1: Backend configuration files showing the database connection configuration and Cloudinary integration.*
 
@@ -53,7 +53,7 @@ The application contains 13 main Mongoose models.
 | 12 | AdminActivity | Administrative activity records |
 | 13 | StoreSettings | Store configuration |
 
-![MongoDB Mongoose Models](Models.jpg)
+![MongoDB Mongoose Models](Models.JPG)
 
 *Figure 6.2: Backend models directory showing the Mongoose model files used by Laurelite Importation Hub.*
 
@@ -87,7 +87,7 @@ It also provides a password comparison method used during authentication.
 
 The `isAdmin` and `isSeller` fields serve different purposes. The seller field is preliminary groundwork and does not represent a complete operational seller management system.
 
-![User Model Code](User js.jpg)
+![User Model Code](User%20js.jpg)
 
 *Figure 6.3: User model implementation showing account information, authentication fields and user-related data.*
 
@@ -129,7 +129,7 @@ productSchema.index({ name: "text" });
 
 This supports text-based product search functionality.
 
-![Product Model Code](Product js.jpg)
+![Product Model Code](Product%20js.jpg)
 
 *Figure 6.4: Product model implementation showing product information, pricing, inventory and related fields.*
 
@@ -141,7 +141,7 @@ It includes a category name with a uniqueness constraint to prevent duplicate ca
 
 This helps organise products and supports category-based browsing.
 
-![Category Model Code](Category js.jpg)
+![Category Model Code](Category%20js.jpg)
 
 *Figure 6.5: Category model implementation defining product category records.*
 
@@ -161,7 +161,7 @@ It includes:
 
 The cart structure allows the application to associate selected products with individual customer accounts.
 
-![Cart Model Code](Cart js.jpg)
+![Cart Model Code](Cart%20js.jpg)
 
 *Figure 6.6: Cart model implementation showing customer and product references, quantities and cart information.*
 
@@ -201,7 +201,7 @@ const COMMISSION_RATE = 0.1;
 
 This represents a 10% commission calculation in the seller-related order logic. It does not mean the complete seller marketplace is operational.
 
-![Order Model Code](Order js.jpg)
+![Order Model Code](Order%20js.jpg)
 
 *Figure 6.7: Order model implementation showing order information, product details and payment-related fields.*
 
@@ -233,7 +233,7 @@ The wallet uses NGN as its currency and supports active and frozen statuses.
 
 The schema also includes safeguards against negative wallet balances.
 
-![Wallet Model Code](Wallet js.jpg)
+![Wallet Model Code](Wallet%20js.jpg)
 
 *Figure 6.8: Wallet model implementation showing wallet ownership, balance and currency information.*
 
@@ -241,7 +241,7 @@ The schema also includes safeguards against negative wallet balances.
 
 The backend includes reusable utility functions supporting wallet operations, including wallet creation, funding and debiting.
 
-![Wallet Utility Functions](Utils.jpg)
+![Wallet Utility Functions](Utils.JPG)
 
 *Figure 6.9: Backend utility files showing wallet funding, wallet debiting and wallet creation operations.*
 
@@ -270,7 +270,7 @@ The model also records:
 
 Keeping wallet transactions separate from the wallet balance provides a record of how wallet balances change over time.
 
-![Wallet Transaction Model Code](Wallet transaction.jpg)
+![Wallet Transaction Model Code](Wallet%20transaction%20.jpg)
 
 *Figure 6.10: WalletTransaction model implementation showing transaction records, amounts, status and related wallet information.*
 
@@ -298,7 +298,7 @@ Important information includes:
 
 The refund model supports the administrative refund workflow and helps maintain records of refund operations.
 
-![Refund Model Code](Refund js.jpg)
+![Refund Model Code](Refund%20js.jpg)
 
 *Figure 6.11: Refund model implementation showing refund details, payment methods and processing information.*
 
@@ -319,7 +319,7 @@ The support mode includes values such as AI and Human.
 
 The presence of an AI mode in the schema should not be interpreted as proof that a complete AI support service is integrated.
 
-![Conversation Model Code](Conversation js.jpg)
+![Conversation Model Code](Conversation%20js.jpg)
 
 *Figure 6.12: Conversation model implementation showing conversation participants, classification and support information.*
 
@@ -340,7 +340,7 @@ The sender type supports user, administrator and AI classifications.
 
 Message content has a maximum length of 5,000 characters.
 
-![Message Model Code](Message js.jpg)
+![Message Model Code](Message%20js.jpg)
 
 *Figure 6.13: Message model implementation showing message content, sender information and conversation references.*
 
