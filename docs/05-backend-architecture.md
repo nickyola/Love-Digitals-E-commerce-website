@@ -14,11 +14,11 @@ The backend exposes API endpoints that allow the React frontend to communicate w
 
 ### 5.1.1 Backend Technology Overview
 
-![Node.js Logo](Nodejs.png)
+![Node.js Logo](Nodejs.svg.png)
 
 *Figure 5.1: Node.js JavaScript runtime used to power the backend.*
 
-![Express.js Logo](Express.png)
+![Express.js Logo](Express.svg.png)
 
 *Figure 5.2: Express.js framework used to build the backend API.*
 
@@ -67,7 +67,7 @@ backend/
 └── .env
 ```
 
-![Backend Project Structure](Backend-Structure.jpg)
+![Backend Project Structure](Backend-structure.jpg)
 
 *Figure 5.3: Backend project directory structure showing the separation of application responsibilities.*
 
@@ -199,7 +199,7 @@ The models directory contains Mongoose schemas used to define and manage applica
 
 ### 5.3.4 Middleware
 
-![Backend Middleware](Middleware.JPEG)
+![Backend Middleware](Middleware.JPG)
 
 *Figure 5.23: Backend middleware files for authentication, administrator access, seller-related checks and uploads.*
 
@@ -218,7 +218,7 @@ Services and utility functions provide reusable operations that support the appl
 This helps avoid unnecessary duplication across controllers.
 
 ## 5.4 Server Configuration
-![Backend Root Files](Backend-Root.JPG)
+![Backend Root Files](Backend-roots.jpg)
 
 *Figure 5.4: Backend root directory showing the server entry point and project configuration files.*
 ![Backend Configuration](Config.JPG)
@@ -271,7 +271,7 @@ This organisation keeps related API functionality together and makes the backend
 
 Postman was used during development to test backend endpoints, inspect responses and verify application operations.
 
-![Backend API Testing](API-Testing.jpg)
+![Backend API Testing](API-testing.jpg)
 
 *Figure 5.4: Backend API endpoint testing and response verification using Postman.*
 
@@ -342,7 +342,7 @@ The backend uses Multer to handle file uploads and Cloudinary for cloud-based me
 
 This integration supports the application's image upload functionality without requiring the application to store every uploaded image directly on its own server.
 
-![Cloudinary Media Management](Cloudinary.jpg)
+![Cloudinary Media Management](Cloudinary.JPG)
 
 *Figure 5.5: Cloudinary media management dashboard used for uploaded application images.*
 
@@ -363,7 +363,7 @@ The implementation includes:
 
 An online-users map is used to track connected users during active sessions.
 
-![Laurelite Real-Time Messaging](Socketio.jpg)
+![Laurelite Real-Time Messaging](Socket.io.JPG)
 
 *Figure 5.6: Laurelite messaging interface demonstrating real-time communication functionality.*
 
