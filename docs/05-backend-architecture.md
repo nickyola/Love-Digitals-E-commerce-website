@@ -1,10 +1,11 @@
+
 # Chapter 5: Backend Architecture and API Structure
 
-[← Back to Main README](../README.md)
+[← Back to Main README](../README.md) | [← Previous: Frontend Architecture](04-frontend-architecture.md)
 
 ## 5.1 Introduction
 
-The backend is the engine that powers Lovedigitals Importation Hub.
+The backend is the engine that powers LoveDigitals Importation Hub.
 
 It handles application requests, authentication, database operations, payment processing, order management, wallet transactions, notifications and other business logic.
 
@@ -71,14 +72,11 @@ backend/
 
 *Figure 5.3: Backend project directory structure showing the separation of application responsibilities.*
 
-
 ### 5.3.1 Controllers
 
 Controllers contain the application logic responsible for processing incoming requests, executing business operations and returning appropriate responses.
 
 The backend contains several controller modules, each responsible for a specific area of application functionality.
-
-The major controller implementations include:
 
 **Authentication and User Management**
 
@@ -184,6 +182,7 @@ The major controller implementations include:
 Each controller is responsible for its respective application operations, helping maintain separation of concerns across the backend.
 
 ### 5.3.2 Routes
+
 ![Backend Routes](Routes.JPG)
 
 *Figure 5.21: Backend API route files showing the different application endpoints.*
@@ -191,6 +190,7 @@ Each controller is responsible for its respective application operations, helpin
 The routes directory defines the API endpoints and connects incoming requests to their corresponding controllers and middleware.
 
 ### 5.3.3 Models
+
 ![Backend Models](Models.JPG)
 
 *Figure 5.22: Mongoose models defining the application's users, products, orders, wallets, transactions and other data structures.*
@@ -218,12 +218,15 @@ Services and utility functions provide reusable operations that support the appl
 This helps avoid unnecessary duplication across controllers.
 
 ## 5.4 Server Configuration
+
 ![Backend Root Files](Backend-roots.jpg)
 
-*Figure 5.4: Backend root directory showing the server entry point and project configuration files.*
+*Figure 5.25: Backend root directory showing the server entry point and project configuration files.*
+
 ![Backend Configuration](Config.JPG)
 
-*Figure 5.25: Backend configuration files for database connectivity and Cloudinary integration.*
+*Figure 5.26: Backend configuration files for database connectivity and Cloudinary integration.*
+
 The backend entry point is `server.js`.
 
 It is responsible for configuring the Express application, connecting the database, registering middleware, mounting routes and starting the server.
@@ -273,7 +276,7 @@ Postman was used during development to test backend endpoints, inspect responses
 
 ![Backend API Testing](API-testing.jpg)
 
-*Figure 5.4: Backend API endpoint testing and response verification using Postman.*
+*Figure 5.27: Backend API endpoint testing and response verification using Postman.*
 
 ## 5.6 Authentication and Authorisation
 
@@ -344,7 +347,7 @@ This integration supports the application's image upload functionality without r
 
 ![Cloudinary Media Management](Cloudinary.JPG)
 
-*Figure 5.5: Cloudinary media management dashboard used for uploaded application images.*
+*Figure 5.28: Cloudinary media management dashboard used for uploaded application images.*
 
 ## 5.11 Real-Time Communication with Socket.IO
 
@@ -363,9 +366,9 @@ The implementation includes:
 
 An online-users map is used to track connected users during active sessions.
 
-![lovedigitals Real-Time Messaging](Socket.io.JPG)
+![LoveDigitals Real-Time Messaging](Socket.io.JPG)
 
-*Figure 5.6: Lovedigitals messaging interface demonstrating real-time communication functionality.*
+*Figure 5.29: LoveDigitals messaging interface demonstrating real-time communication functionality.*
 
 ## 5.12 Scheduled Background Tasks
 
@@ -419,11 +422,11 @@ PM2 is used to manage the backend process and monitor its runtime status.
 
 ![PM2 Process Monitoring](PM2.jpg)
 
-*Figure 5.7: PM2 process monitoring dashboard for the deployed Laurelite backend.*
+*Figure 5.30: PM2 process monitoring for the deployed backend application.*
 
 ## 5.16 Conclusion
 
-The backend architecture provides the functionality that connects the different parts of Lovedigitals Importation Hub.
+The backend architecture provides the functionality that connects the different parts of LoveDigitals Importation Hub.
 
 By separating routes, controllers, models, middleware and reusable services, I created a structure that supports the application's current functionality while providing room for future development.
 
@@ -431,4 +434,4 @@ It also brings together authentication, database operations, payment integration
 
 ---
 
-[← Previous: Frontend Architecture](04-frontend-architecture.md) | [Back to Main README](../README.md) | [Next: Database Architecture →](06-database-architecture.md)
+[← Previous: Frontend Architecture](04-frontend-architecture.md) | [Back to Main README](../README.md) | [Next: Database Architecture](06-database-architecture.md)
