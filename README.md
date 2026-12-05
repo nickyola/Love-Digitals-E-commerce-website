@@ -2,12 +2,13 @@
 # LoveDigitals Importation Hub
 
 <p align="center">
-  <strong>A modern, responsive e-commerce platform built to make online shopping easier and more accessible.</strong>
+  <strong>A modern, full-stack e-commerce platform engineered for seamless digital commerce.</strong>
 </p>
 
 <p align="center">
   <a href="https://lovedigitals.online">🌐 Live Website</a> ·
   <a href="#project-overview">Project Overview</a> ·
+  <a href="#product-showcase">Product Showcase</a> ·
   <a href="#technology-stack">Technology Stack</a> ·
   <a href="#system-architecture">System Architecture</a> ·
   <a href="#project-documentation">Documentation</a>
@@ -27,7 +28,7 @@
   <img src="https://img.shields.io/badge/Cloudinary-Media_Storage-3448C5?logo=cloudinary&logoColor=white" alt="Cloudinary" />
   <img src="https://img.shields.io/badge/Socket.IO-Realtime-010101?logo=socketdotio&logoColor=white" alt="Socket.IO" />
   <img src="https://img.shields.io/badge/Git-Version_Control-F05032?logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
 ---
@@ -38,29 +39,30 @@
 |:---:|---|
 | 01 | [Project Overview](#project-overview) |
 | 02 | [Project Motivation](#project-motivation) |
-| 03 | [Key Features](#key-features) |
-| 04 | [Technology Stack](#technology-stack) |
-| 05 | [System Architecture](#system-architecture) |
-| 06 | [Deployment and Infrastructure](#deployment-and-infrastructure) |
-| 07 | [Security](#security) |
-| 08 | [Project Documentation](#project-documentation) |
-| 09 | [Future Development](#future-development) |
-| 10 | [Live Application](#live-application) |
-| 11 | [Author's Note](#authors-note) |
+| 03 | [Product Showcase](#product-showcase) |
+| 04 | [Key Features](#key-features) |
+| 05 | [Technology Stack](#technology-stack) |
+| 06 | [System Architecture](#system-architecture) |
+| 07 | [Deployment and Infrastructure](#deployment-and-infrastructure) |
+| 08 | [Security](#security) |
+| 09 | [Project Documentation](#project-documentation) |
+| 10 | [Future Development](#future-development) |
+| 11 | [Live Application](#live-application) |
+| 12 | [Author's Note](#authors-note) |
 
 ---
 
 ## Project Overview
 
-Lovedigitals Importation Hub is a full-stack e-commerce platform I designed and developed to provide customers with a convenient way to discover products, shop online, manage their orders and make payments.
+**LoveDigitals Importation Hub** is a full-stack e-commerce platform I designed, developed and deployed to provide customers with a convenient way to discover products, shop online, manage orders and make payments.
 
-The platform combines a retail shopping experience with the foundation for a broader multi-vendor marketplace.
+The platform combines a retail shopping experience with the technical foundation for a broader multi-vendor marketplace.
 
-Built with React and Vite on the frontend, Node.js and Express on the backend, and MongoDB for data management, the application is deployed on AWS infrastructure and integrates services for payments, authentication, media storage and real-time communication.
+Built with React and Vite on the frontend, Node.js and Express on the backend, and MongoDB for data management, the application is deployed on AWS infrastructure and integrates services for payment processing, authentication, media storage and real-time communication.
 
-My goal was to build a practical, scalable foundation that can support a growing online shopping business while providing customers with a smooth and responsive experience.
+Beyond the shopping experience, the project demonstrates the engineering involved in building and maintaining a production web application — from frontend development and backend architecture to cloud infrastructure, deployment automation, security and monitoring.
 
-[↑ Back to Table of Contents](#table-of-contents)
+My goal was to build a practical, scalable foundation that can support a growing online shopping business while delivering a smooth and responsive customer experience.
 
 ---
 
@@ -68,7 +70,9 @@ My goal was to build a practical, scalable foundation that can support a growing
 
 I wanted to build something beyond another ordinary e-commerce website.
 
-Many online shopping platforms follow similar layouts and experiences. I wanted to create a platform with its own identity, a responsive interface and practical features that make shopping easier for customers.
+The idea was to create a platform with its own identity, a responsive shopping experience and practical features that make online shopping easier for customers.
+
+More importantly, I wanted to take an idea through the complete software development lifecycle — from planning and architecture to implementation, deployment and production troubleshooting.
 
 The development process challenged me across several areas of software engineering, including:
 
@@ -79,11 +83,73 @@ The development process challenged me across several areas of software engineeri
 - Payment gateway and wallet integration.
 - Real-time communication.
 - Cloud infrastructure and AWS deployment.
-- Production troubleshooting and maintenance.
+- CI/CD automation.
+- Production monitoring and troubleshooting.
+- Technical documentation and maintenance.
 
-From the first stages of development to deploying the application, this project has been a practical journey of learning, problem-solving and turning an idea into a working product.
+From the initial stages of development to deploying the application, this project has been a practical journey of learning, engineering, problem-solving and turning an idea into a working product.
 
-[↑ Back to Table of Contents](#table-of-contents)
+---
+
+## Product Showcase
+
+The following screenshots showcase key areas of the LoveDigitals Importation Hub application, including the customer storefront, product catalogue, shopping experience and administrative environment.
+
+### 1. Storefront and Homepage
+
+<p align="center">
+  <img src="docs/Home.jpeg" alt="LoveDigitals Importation Hub homepage" width="100%" />
+</p>
+
+The customer-facing homepage introduces the store, highlights featured products and provides navigation into the shopping experience.
+
+### 2. Product Categories
+
+<p align="center">
+  <img src="docs/Category.jpeg" alt="LoveDigitals product categories" width="100%" />
+</p>
+
+A structured category experience that helps customers discover products and navigate the catalogue.
+
+### 3. Product Catalogue
+
+<p align="center">
+  <img src="docs/Products.jpeg" alt="LoveDigitals product catalogue" width="100%" />
+</p>
+
+The product catalogue presents available products and supports product discovery across the store.
+
+### 4. Shopping Cart
+
+<p align="center">
+  <img src="docs/Cart.jpeg" alt="LoveDigitals shopping cart and order summary" width="100%" />
+</p>
+
+The shopping cart provides customers with an organised view of selected products and their order summary before checkout.
+
+### 5. Administrative Dashboard
+
+<p align="center">
+  <img src="docs/Admin.jpeg" alt="LoveDigitals administrative dashboard" width="100%" />
+</p>
+
+The administrative dashboard provides an overview of important store operations and management activities.
+
+### 6. Customer Management
+
+<p align="center">
+  <img src="docs/Customers.jpeg" alt="LoveDigitals customer management interface" width="100%" />
+</p>
+
+Administrative customer management functionality for viewing and managing customer records.
+
+### 7. Store Settings
+
+<p align="center">
+  <img src="docs/Settings.jpeg" alt="LoveDigitals administrative settings interface" width="100%" />
+</p>
+
+The administrative settings area provides configuration options for managing the application.
 
 ---
 
@@ -95,11 +161,11 @@ From the first stages of development to deploying the application, this project 
 - Google authentication.
 - Secure login and password recovery.
 - Product browsing and category navigation.
-- Product search and product details.
+- Product search and detailed product views.
 - Shopping cart and wishlist.
 - Order placement and order tracking.
 - Customer wallet.
-- Order payment and payment verification.
+- Payment processing and verification.
 - Notifications and customer support.
 - Customer profile and address management.
 
@@ -137,8 +203,6 @@ The administrative functionality provides tools for managing important platform 
 - Real-time messaging infrastructure.
 - Online-user tracking.
 - Customer and administrator communication.
-
-[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -208,8 +272,7 @@ The platform uses a combination of frontend, backend, database, cloud and third-
   <img src="https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white" alt="Nginx" />
   <img src="https://img.shields.io/badge/PM2-2B037A" alt="PM2" />
   <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/MobaXterm-SSH-444444" alt="MobaXterm" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Certbot-003A70" alt="Certbot" />
   <img src="https://img.shields.io/badge/Datadog-632CA6?logo=datadog&logoColor=white" alt="Datadog" />
 </p>
@@ -222,6 +285,8 @@ The platform uses a combination of frontend, backend, database, cloud and third-
 - Nginx
 - PM2
 - Git and GitHub
+- GitHub Actions
+- SSH-based server deployment
 - MobaXterm
 - Certbot and Let's Encrypt
 - Datadog
@@ -247,7 +312,7 @@ The platform uses a combination of frontend, backend, database, cloud and third-
 |---|---|
 | Frontend | React, Vite, JavaScript, CSS |
 | Backend | Node.js, Express.js |
-| Database | MongoDB, Mongoose |
+| Database | MongoDB Atlas, Mongoose |
 | Authentication | JWT, bcryptjs, Google OAuth |
 | Payments | Paystack |
 | Media Storage | Cloudinary |
@@ -255,33 +320,34 @@ The platform uses a combination of frontend, backend, database, cloud and third-
 | Email | Nodemailer, Mailtrap for testing |
 | Cloud | AWS EC2, VPC, Security Groups |
 | Server | Ubuntu, Nginx, PM2 |
+| CI/CD | GitHub Actions |
 | SSL | Certbot, Let's Encrypt |
 | Monitoring | Datadog |
 | Version Control | Git, GitHub |
 | SEO | Google Search Console, metadata, robots.txt, sitemap.xml |
 
-[↑ Back to Table of Contents](#table-of-contents)
-
 ---
 
 ## System Architecture
 
-Lovedigitals Importation Hub follows a client-server architecture in which the frontend communicates with the backend through API requests.
+LoveDigitals Importation Hub follows a client-server architecture in which the frontend communicates with the backend through secure HTTP API requests.
+
+The production environment separates the frontend and backend across dedicated AWS EC2 instances, while MongoDB Atlas provides managed database hosting.
 
 ### Architecture Components
 
 | Component | Technology | Responsibility |
 |---|---|---|
 | Frontend | React and Vite | User interface and client-side application |
+| Frontend Hosting | AWS EC2 and Nginx | Frontend hosting and delivery |
 | Backend | Node.js and Express | Business logic and API operations |
+| Backend Hosting | AWS EC2 and PM2 | Backend hosting and process management |
 | Database | MongoDB Atlas | Application data storage |
 | Authentication | JWT and Google OAuth | User identity and access |
 | Payments | Paystack | Payment processing |
 | Media Storage | Cloudinary | Image and media management |
 | Real-Time Services | Socket.IO | Real-time communication |
-| Web Server | Nginx | Frontend delivery and server configuration |
-| Process Manager | PM2 | Backend process management |
-| Hosting | AWS EC2 | Application infrastructure |
+| CI/CD | GitHub Actions | Automated deployment workflows |
 
 ### High-Level Architecture Diagram
 
@@ -290,19 +356,35 @@ flowchart TD
     A[Customer / Administrator] --> B[React + Vite Frontend]
     B --> C[HTTPS API Requests]
     C --> D[Node.js + Express Backend]
+
+    I[AWS EC2 - Frontend] --> K[Nginx]
+    K --> B
+
+    J[AWS EC2 - Backend] --> L[PM2]
+    L --> D
+
     D --> E[(MongoDB Atlas)]
     D --> F[Paystack]
     D --> G[Cloudinary]
     D --> H[Socket.IO]
-    I[AWS EC2 - Frontend] --> B
-    J[AWS EC2 - Backend] --> D
-    K[Nginx] --> I
-    L[PM2] --> J
+
+    M[GitHub Repository] --> N[GitHub Actions]
+    N --> I
+    N --> J
 ```
 
-The frontend and backend are hosted on separate AWS EC2 instances, while MongoDB Atlas provides the managed database service.
+### Architecture Overview
 
-[↑ Back to Table of Contents](#table-of-contents)
+- The frontend provides the customer and administrative interfaces.
+- Nginx serves the frontend application from the frontend EC2 environment.
+- The frontend communicates with the backend through HTTPS API requests.
+- Express handles application logic, authentication, payments and other backend operations.
+- MongoDB Atlas stores application data.
+- Paystack handles payment processing.
+- Cloudinary manages product images and other media assets.
+- Socket.IO supports real-time communication.
+- PM2 manages the backend application process.
+- GitHub Actions automates the configured deployment workflows.
 
 ---
 
@@ -319,11 +401,12 @@ The production setup includes:
 - AWS EC2 instances.
 - Custom VPC and Security Group configuration.
 - Ubuntu server environments.
-- Nginx for frontend delivery and reverse proxy configuration.
+- Nginx for frontend delivery and server configuration.
 - PM2 for backend process management.
 - MongoDB Atlas for database hosting.
 - Domain and DNS configuration.
 - HTTPS using Let's Encrypt SSL certificates.
+- GitHub Actions for automated deployment workflows.
 
 ### Production URLs
 
@@ -332,9 +415,9 @@ The production setup includes:
 | Live Website | [https://lovedigitals.online](https://lovedigitals.online) |
 | Backend API | [https://api.lovedigitals.online](https://api.lovedigitals.online) |
 
-### Deployment Approach
+### Deployment Workflow
 
-The deployment workflow involved:
+The deployment process includes:
 
 1. Preparing the frontend production build.
 2. Configuring the AWS server environments.
@@ -344,17 +427,28 @@ The deployment workflow involved:
 6. Configuring domain names and DNS records.
 7. Setting up HTTPS certificates.
 8. Managing the backend process with PM2.
-9. Verifying the production application and its integrations.
+9. Configuring GitHub Actions workflows for deployment.
+10. Verifying the production application and its integrations.
 
-Git and GitHub are used for source control and tracking development changes. A fully automated CI/CD pipeline is not being presented as an operational feature in this documentation.
+### CI/CD Automation
 
-[↑ Back to Table of Contents](#table-of-contents)
+GitHub Actions is used to automate configured frontend and backend deployment workflows.
+
+The workflows support:
+
+- Frontend production builds.
+- Deployment of frontend build files to the frontend EC2 environment.
+- Backend deployment through SSH.
+- Updating the backend application on the server.
+- Restarting the backend process with PM2.
+
+This reduces the need to manually repeat deployment steps whenever changes are ready for production.
 
 ---
 
 ## Security
 
-Security considerations were incorporated throughout the development of Lovedigitals Importation Hub.
+Security considerations were incorporated throughout the development of LoveDigitals Importation Hub.
 
 Some of the implemented measures include:
 
@@ -373,13 +467,11 @@ The backend is responsible for enforcing access permissions on protected operati
 
 Security remains an ongoing responsibility as the platform evolves and additional functionality is introduced.
 
-[↑ Back to Table of Contents](#table-of-contents)
-
 ---
 
 ## Project Documentation
 
-The technical documentation for Lovedigitals Importation Hub is organized into ten chapters.
+The technical documentation for LoveDigitals Importation Hub is organized into ten chapters.
 
 Each chapter covers a specific part of the planning, architecture, implementation, deployment or maintenance process.
 
@@ -410,13 +502,11 @@ Each chapter covers a specific part of the planning, architecture, implementatio
 | Review payment implementation | [Chapter 08 — Payments and Wallet](docs/08-payment-and-wallet.md) |
 | Explore deployment | [Chapter 09 — AWS Infrastructure](docs/09-deployment-and-infrastructure.md) |
 
-[↑ Back to Table of Contents](#table-of-contents)
-
 ---
 
 ## Future Development
 
-Lovedigitals Importation Hub is designed with room for further expansion.
+LoveDigitals Importation Hub is designed with room for further expansion.
 
 Some of the areas I intend to develop include:
 
@@ -430,7 +520,7 @@ Some of the areas I intend to develop include:
 
 ### China Sourcing and Preorder Marketplace
 
-One of the broader business goals behind Lovedigitals Importation Hub is to make shopping from China easier for Nigerians.
+One of the broader business goals behind LoveDigitals Importation Hub is to make shopping from China easier for Nigerians.
 
 The long-term vision includes:
 
@@ -439,9 +529,7 @@ The long-term vision includes:
 - Access to product sourcing opportunities at competitive prices.
 - A more convenient process for Nigerians who want to purchase products from Chinese marketplaces.
 
-
-
-[↑ Back to Table of Contents](#table-of-contents)
+These features represent the platform's future direction and are not presented as fully operational functionality in the current retail application.
 
 ---
 
@@ -451,41 +539,52 @@ Explore the deployed application:
 
 <p align="center">
   <a href="https://lovedigitals.online">
-    <strong>🌐 Visit Lovedigitals Importation Hub</strong>
+    <strong>🌐 Visit LoveDigitals Importation Hub</strong>
   </a>
 </p>
 
-- Website: [https://lovedigitals.online](https://lovedigitals.online)
-- API: [https://api.lovedigitals.online](https://api.lovedigitals.online)
-
-[↑ Back to Table of Contents](#table-of-contents)
+| Component | Link |
+|---|---|
+| Live Website | [https://lovedigitals.online](https://lovedigitals.online) |
+| Backend API | [https://api.lovedigitals.online](https://api.lovedigitals.online) |
+| GitHub Repository | [LoveDigitals Importation Hub](https://github.com/nickyola/Love-Digitals-E-commerce-website) |
 
 ---
 
 ## Author's Note
 
-Building Lovedigitals Importation Hub has been a major part of my growth as a developer/devOps.
+Building LoveDigitals Importation Hub has been a major part of my growth as a software engineer.
 
-From designing the interface and building the backend to integrating payments, configuring AWS infrastructure, deploying the application and troubleshooting production issues, every stage taught me something new.
+From designing the interface and developing the backend to integrating payments, configuring AWS infrastructure, implementing deployment automation and troubleshooting production issues, every stage challenged me to think critically and improve my engineering skills.
 
-It was not always easy. There were challenges, debugging sessions, unexpected errors and moments when I had to go back, rethink and rebuild.
+It was not always easy. There were debugging sessions, unexpected errors, infrastructure challenges and moments when I had to step back, rethink an approach and rebuild.
 
 But I kept learning, improving and pushing forward until the idea became a live application.
 
-This project is a practical demonstration of my experience across full-stack development, backend engineering, cloud engineering and DevOps.
+This project represents my practical experience across:
 
-And most importantly, it reminds me that I can take an idea, commit to it and build something real.
+- Full-stack software development.
+- Backend engineering and API design.
+- Database architecture.
+- Cloud engineering and AWS infrastructure.
+- DevOps and CI/CD automation.
+- Application security.
+- Production deployment and maintenance.
 
-[↑ Back to Table of Contents](#table-of-contents)
+Most importantly, it represents what is possible when an idea is supported by curiosity, consistency, determination and the willingness to keep learning.
 
 ---
 
 <p align="center">
-  <strong>lovedigitals Importation Hub</strong>
+  <strong>LoveDigitals Importation Hub</strong>
 </p>
 
 <p align="center">
-  Built with determination, patience and plenty of debugging. 😂
+  <em>Built with determination, patience and plenty of debugging. 😂</em>
+</p>
+
+<p align="center">
+  <strong>LoveDigitals — Where Innovation Meets Engineering.</strong>
 </p>
 
 <p align="center">
