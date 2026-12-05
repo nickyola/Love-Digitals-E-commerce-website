@@ -1,11 +1,11 @@
 
 # Chapter 7: Authentication, Authorisation and Application Security
 
-[← Back to Main README](../README.md)
+[← Back to Main README](../README.md) | [← Previous: Database Architecture](06-database-architecture.md)
 
 ## 7.1 Introduction
 
-Security is an important part of Lovedigitals Importation Hub because the application handles customer accounts, personal information, orders, payments and wallet transactions.
+Security is an important part of LoveDigitals Importation Hub because the application handles customer accounts, personal information, orders, payments and wallet transactions.
 
 I implemented an authentication and authorisation system to control access to the application and protect restricted operations.
 
@@ -296,4 +296,4 @@ Security remains an ongoing responsibility, especially as the platform expands i
 
 ---
 
-[← Previous: Database Architecture](06-database-architecture.md) | [Back to Main README](../README.md) | [Next: Payments and Wallet System →](08-payment-and-wallet.md)
+[← Previous: Database Architecture](06-database-architecture.md) | [Back to Main README](../README.md) | [Next: Payments and Wallet System](08-payment-and-wallet.md)
