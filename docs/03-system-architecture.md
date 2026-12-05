@@ -5,7 +5,7 @@
 
 ## 3.1 Introduction
 
-This chapter explains the overall architecture of Laurelite Importation Hub, the technologies used to build it and how the different components communicate.
+This chapter explains the overall architecture of Lovedigitals Importation Hub, the technologies used to build it and how the different components communicate.
 
 I designed the application using a client-server architecture, separating the frontend, backend and database responsibilities.
 
@@ -28,7 +28,7 @@ The application consists of the following major components:
                 USERS
                   |
                   v
-         Laurelite Website
+         Lovedigitals Website
             React + Vite
                   |
                   v
@@ -57,14 +57,14 @@ Additional Services:
 ```
 
 
-![Laurelite System Architecture](Architecture.PNG)
+![lovedigitals System Architecture](Architecture.PNG)
 
-*Figure 3.1: High-Level Architecture of Laurelite Importation Hub.*
+*Figure 3.1: High-Level Architecture of Lovedigitals Importation Hub.*
 ## 3.3 Frontend Technology Stack
 
-![Laurelite Frontend](Home.jpg.JPG)
+![lovedigitals Frontend](Home.jpeg)
 
-*Figure 3.2: Laurelite Frontend Application.*
+*Figure 3.2: Lovedigitals Frontend Application.*
 
 The frontend is responsible for rendering the application interface and providing the interactions customers and administrators use.
 
@@ -356,7 +356,7 @@ The system architecture brings together frontend engineering, backend developmen
 
 Each technology was selected to support a specific responsibility within the application.
 
-Understanding how these components work together is important when maintaining, troubleshooting or extending Laurelite Importation Hub.
+Understanding how these components work together is important when maintaining, troubleshooting or extending Lovedigitals Importation Hub.
 
 ---
 
