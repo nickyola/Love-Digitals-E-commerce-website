@@ -4,7 +4,7 @@
 
 ## 5.1 Introduction
 
-The backend is the engine that powers Laurelite Importation Hub.
+The backend is the engine that powers Lovedigitals Importation Hub.
 
 It handles application requests, authentication, database operations, payment processing, order management, wallet transactions, notifications and other business logic.
 
@@ -363,9 +363,9 @@ The implementation includes:
 
 An online-users map is used to track connected users during active sessions.
 
-![Laurelite Real-Time Messaging](Socket.io.JPG)
+![lovedigitals Real-Time Messaging](Socket.io.JPG)
 
-*Figure 5.6: Laurelite messaging interface demonstrating real-time communication functionality.*
+*Figure 5.6: Lovedigitals messaging interface demonstrating real-time communication functionality.*
 
 ## 5.12 Scheduled Background Tasks
 
@@ -423,7 +423,7 @@ PM2 is used to manage the backend process and monitor its runtime status.
 
 ## 5.16 Conclusion
 
-The backend architecture provides the functionality that connects the different parts of Laurelite Importation Hub.
+The backend architecture provides the functionality that connects the different parts of Lovedigitals Importation Hub.
 
 By separating routes, controllers, models, middleware and reusable services, I created a structure that supports the application's current functionality while providing room for future development.
 
