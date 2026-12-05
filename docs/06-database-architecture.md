@@ -5,7 +5,7 @@
 
 ## 6.1 Introduction
 
-The database is one of the most important parts of Laurelite Importation Hub because it stores and manages the information required by the application.
+The database is one of the most important parts of Lovedigitals Importation Hub because it stores and manages the information required by the application.
 
 I used MongoDB with Mongoose to design the database structure and manage application records.
 
@@ -446,7 +446,7 @@ These areas represent future development opportunities rather than existing dedi
 
 ## 6.20 Conclusion
 
-The database architecture provides the foundation for the major operations of Laurelite Importation Hub.
+The database architecture provides the foundation for the major operations of Lovedigitals Importation Hub.
 
 By organising application information into dedicated Mongoose models, I created a structured approach to managing customers, products, orders, wallets, payments, refunds and administrative operations.
 
