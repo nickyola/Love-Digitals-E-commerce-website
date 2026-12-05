@@ -3,11 +3,11 @@ Chapter 1: Project Overview
 ← Back to Main README
 
 1.1 Introduction
-![Laurelite Homepage](Home.jpg.JPG)
+![loveDigitals Homepage](Home.jpeg)
 
-*Figure 1.1: Laurelite Importation Hub — Production Homepage.*
+*Figure 1.1: Lovedigitals Importation Hub — Production Homepage.*
 
-Laurelite Importation Hub is a full-stack e-commerce platform I conceptualised, designed and developed to provide customers with a convenient and accessible online shopping experience.
+Lovedigitals Importation Hub is a full-stack e-commerce platform I conceptualised, designed and developed to provide customers with a convenient and accessible online shopping experience.
 
 The platform brings together product discovery, shopping cart management, secure checkout, online payments, customer wallets, order management and administrative operations within one application.
 
@@ -15,14 +15,12 @@ I built the application with a focus on usability, responsiveness, functionality
 
 The platform is deployed at https://lovedigitals.online.
 
-Figure 1.1: Laurelite Importation Hub — Production Homepage.
+Figure 1.1: Lovedigitals Importation Hub — Production Homepage.
 
 1.2 Project Background
 
 
-*Figure 1.2: Laurelite Responsive Mobile Interface.*
-
-My motivation for building Laurelite Importation Hub came from wanting to create something beyond the typical e-commerce website.
+My motivation for building Lovedigitals Importation Hub came from wanting to create something beyond the typical e-commerce website.
 
 I noticed that many online shopping platforms followed similar designs and experiences. I wanted to build a platform with its own identity, a clean interface and features that make online shopping easier for customers.
 
@@ -32,13 +30,11 @@ The project also gave me an opportunity to apply my knowledge of frontend develo
 
 1.3 Project Vision
 
-My vision is to develop Laurelite Importation Hub into a comprehensive shopping platform that makes purchasing products easier for Nigerians.
+My vision is to develop Lovedigitals Importation Hub into a comprehensive shopping platform that makes purchasing products easier for Nigerians.
 
 Beyond conventional retail, the broader business vision includes creating access to products sourced from China through Nigerian preorder agents already operating there, with the goal of making products accessible at competitive prices.
 
 1.4 Project Objectives
-
-![Laurelite Mobile Homepage](Mobile.jpg.JPG)
 
 The major objectives of the project include:
 
@@ -52,7 +48,7 @@ The major objectives of the project include:
 * Deploying the application on AWS cloud infrastructure.
 * Creating a foundation that can support future marketplace expansion.
 
-Figure 1.2: Laurelite Responsive Mobile Interface.
+![loveDigitals Mobile Homepage](Mobile.jpeg)
 
 1.5 Business Model
 
@@ -60,7 +56,7 @@ The business concept is built around three major areas:
 
 1. Direct Retail
 
-Laurelite can offer products directly to customers through its own online storefront.
+Lovedigitals can offer products directly to customers through its own online storefront.
 
 2. Multi-Vendor Marketplace
 
@@ -74,9 +70,9 @@ These areas represent the intended business direction, not a claim that every ma
 
 1.6 Target Users
 
-![Laurelite Admin Dashboard](Admin.jpg.JPG)
+![loveDigitals Admin Dashboard](Admin.jpeg)
 
-*Figure 1.3: Laurelite Administrative Dashboard.*
+*Figure 1.3: Lovedigitals Administrative Dashboard.*
 
 The platform is designed with the following user groups in mind:
 
@@ -84,13 +80,13 @@ The platform is designed with the following user groups in mind:
 * Administrators: People responsible for managing customers, products, orders, refunds and platform operations.
 * Future marketplace sellers: Independent vendors who may eventually manage their products and sales through the platform.
 
-Figure 1.3: Laurelite Administrative Dashboard.
+Figure 1.3: Lovedigitals Administrative Dashboard.
 
 1.7 Project Scope
 
-![Laurelite Shopping Cart](Cart.jpg.JPG)
+![lovedigitals Shopping Cart](Cart.jpeg)
 
-*Figure 1.4: Laurelite Shopping Cart and Checkout Entry Point.*
+*Figure 1.4: Lovedigitals Shopping Cart and Checkout Entry Point.*
 
 The developed application includes:
 
@@ -107,7 +103,6 @@ The developed application includes:
 
 Future expansion includes a fully operational seller experience and expanded China sourcing and preorder workflows.
 
-Figure 1.4: Laurelite Shopping Cart and Checkout Entry Point.
 
 1.8 Development Approach
 
@@ -121,7 +116,7 @@ Every stage contributed to my understanding of how real-world web applications a
 
 1.9 Conclusion
 
-Laurelite Importation Hub represents more than a website. It is a practical application of my experience in full-stack development, cloud engineering and DevOps.
+Lovedigitals Importation Hub represents more than a website. It is a practical application of my experience in full-stack development, cloud engineering and DevOps.
 
 Building it required patience, determination, continuous learning and the willingness to solve problems at every stage.
 
