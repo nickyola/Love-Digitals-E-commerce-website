@@ -5,17 +5,19 @@
 
 ## 10.1 Introduction
 
-After deploying Lovedigitals Importation Hub, I also worked on improving the website’s search engine visibility.
+After deploying LoveDigitals Importation Hub, I worked on improving the website's search engine visibility and establishing operational practices for maintaining the production application.
 
-Having a live website is important, but I wanted to make sure search engines could discover and understand the website’s public pages.
+Having a live website is important, but search engines must also be able to discover, crawl and understand its public pages.
 
-This chapter documents the SEO improvements, metadata configuration, sitemap, robots file, Google Search Console setup and ongoing maintenance considerations.
+This chapter documents the technical SEO improvements, metadata configuration, sitemap, robots.txt, Google Search Console integration, search visibility monitoring and ongoing application maintenance.
+
+It also covers backup and recovery arrangements and the continuous improvement of the production environment.
 
 ## 10.2 Search Engine Optimisation
 
-Search Engine Optimisation (SEO) involves improving a website’s structure and content so that search engines can understand and potentially display its pages in search results.
+Search Engine Optimisation (SEO) involves improving a website's structure, content and technical configuration so search engines can understand its pages and potentially display them in relevant search results.
 
-For Lovedigitals Importation Hub, I focused on the technical SEO configuration of the production website.
+For LoveDigitals Importation Hub, I focused on the technical SEO configuration of the production website.
 
 The improvements included:
 
@@ -26,19 +28,22 @@ The improvements included:
 - Canonical URL configuration.
 - Open Graph metadata.
 - XML sitemap.
-- Robots.txt configuration.
+- robots.txt configuration.
 - Google Search Console verification.
+- Search indexing inspection and monitoring.
+
+These improvements established an initial technical SEO foundation for the production application.
 
 ## 10.3 Website Metadata Configuration
 
-I updated the website’s HTML metadata to give search engines and social platforms more meaningful information about the application.
+I updated the website's HTML metadata to provide search engines and social platforms with meaningful information about the application.
 
 ### Page Title
 
 The configured website title is:
 
 ```html
-<title>lovedigitals Importation Hub | Quality Products Online</title>
+<title>LoveDigitals Importation Hub | Quality Products Online</title>
 ```
 
 This provides a branded title instead of the default development title.
@@ -46,6 +51,8 @@ This provides a branded title instead of the default development title.
 ### Meta Description
 
 I added a meta description to communicate the purpose of the website to search engines.
+
+A meaningful description helps search engines understand the page and may be used when generating search result snippets.
 
 ### Robots Metadata
 
@@ -59,15 +66,17 @@ Googlebot-specific metadata was also included as part of the SEO configuration.
 
 Canonical metadata was added to identify the preferred URL for the homepage.
 
+This helps communicate the primary version of the page to search engines.
+
 ### Open Graph Metadata
 
 Open Graph metadata was included to improve how website information is presented when shared on supported social platforms.
 
-![lovedigitals SEO Metadata Configuration](SEOMetadata.jpg)
+![LoveDigitals SEO Metadata Configuration](SEOMetadata.jpg)
 
 *Figure 10.1: Production HTML metadata configuration showing the website title, meta description, crawler directives, canonical URL and Open Graph metadata.*
 
-## 10.4 Robots.txt Configuration
+## 10.4 robots.txt Configuration
 
 I created a robots.txt file to provide crawler instructions and identify the website sitemap.
 
@@ -83,9 +92,11 @@ The file is available at:
 
 https://lovedigitals.online/robots.txt
 
-This configuration allows crawlers to access the website’s public pages and provides the sitemap location.
+This configuration allows crawlers to access the website's public pages and provides the sitemap location.
 
-![lovedigitals Robots.txt Configuration](Robots.jpg)
+The robots.txt file communicates crawling instructions. It does not guarantee that a page will be indexed.
+
+![LoveDigitals Robots.txt Configuration](Robots.jpg)
 
 *Figure 10.2: Production robots.txt file containing crawler directives and the sitemap URL.*
 
@@ -101,22 +112,22 @@ The submitted sitemap includes these six public URLs:
 
 1. Homepage.
 2. Product listing page.
-3. Love Digitals information page.
+3. LoveDigitals information page.
 4. Contact page.
 5. Privacy policy.
 6. Copyright policy.
 
-The sitemap helps search engines discover the public URLs included in it.
+The sitemap provides search engines with a structured list of public URLs that should be considered for discovery and crawling.
 
-Submitting a sitemap does not guarantee that every URL will be indexed, but it provides search engines with a structured list of pages to discover.
+Submitting a sitemap does not guarantee that every URL will be indexed. Search engines independently determine whether and when individual pages are indexed.
 
-![lovedigitals XML Sitemap](Sitemap.jpg)
+![LoveDigitals XML Sitemap](Sitemap.jpg)
 
 *Figure 10.3: Production XML sitemap containing the public URLs submitted for search engine discovery.*
 
 ## 10.6 Google Search Console Integration
 
-I configured Google Search Console to monitor the website’s search visibility.
+I configured Google Search Console to monitor the website's search visibility and indexing status.
 
 ### Domain Verification
 
@@ -136,6 +147,8 @@ https://lovedigitals.online/sitemap.xml
 
 Google Search Console confirmed that the sitemap was processed successfully and reported six discovered pages.
 
+Discovered pages represent URLs identified through the sitemap and do not necessarily mean that all six pages have been indexed.
+
 ![Google Search Console Sitemap Submission](GoogleSitemap.jpg)
 
 *Figure 10.5: Google Search Console confirming successful sitemap processing and six discovered pages.*
@@ -146,36 +159,40 @@ I used the URL Inspection tool to inspect the production homepage:
 
 https://lovedigitals.online/
 
-Google Search Console confirmed that the URL is on Google and that the page is indexed.
+Google Search Console confirmed that the URL was on Google and that the page was indexed at the time of inspection.
 
-The inspection also showed that the page is served over HTTPS.
+The inspection also showed that the page was served over HTTPS.
 
 ![Google Search Console URL Inspection](URLInspection.jpg)
 
-*Figure 10.6: Google Search Console confirming that the Lovedigitals Importation Hub homepage is indexed and eligible to appear in Google Search results.*
+*Figure 10.6: Google Search Console confirming that the LoveDigitals Importation Hub homepage was indexed and eligible to appear in Google Search results at the time of inspection.*
 
-This confirms that the homepage has been indexed. However, indexing does not guarantee a particular search ranking or continuous visibility in search results.
+Indexing confirms that Google has included the inspected page in its index. It does not guarantee a particular search ranking, search position or continuous visibility.
 
 ## 10.7 React and SEO Considerations
 
-Because the frontend is built with React and Vite, I also considered how the application’s structure affects search engine discovery.
+Because the frontend is built with React and Vite, I also considered how the application's client-side rendering approach affects search engine discovery.
 
-Technical SEO improvements are particularly important for a client-side rendered application.
+Technical SEO is particularly important for applications where page content and navigation are rendered through JavaScript.
 
-The current configuration provides important metadata and crawler guidance.
+The current configuration provides important metadata and crawler guidance for the production website.
 
-Further improvements may include:
+Further SEO improvements may include:
 
-- More descriptive product page metadata.
-- Unique titles for important pages.
+- More descriptive metadata for individual product pages.
+- Unique page titles for important routes.
 - Product-specific descriptions.
-- Better category page metadata.
+- Improved category page metadata.
 - Structured data where appropriate.
+- Crawlable internal navigation links.
 - Continued review of search engine crawling and indexing.
+- Evaluation of rendering improvements as the application grows.
+
+These improvements can help search engines better understand individual pages rather than relying only on general homepage metadata.
 
 ## 10.8 Search Visibility Monitoring
 
-Google Search Console provides information that can help monitor how the website performs in Google Search.
+Google Search Console provides information that helps monitor how the website performs in Google Search.
 
 Areas to review include:
 
@@ -188,19 +205,23 @@ Areas to review include:
 - Search performance.
 - Crawling and indexing issues.
 
-Regular monitoring helps identify areas that need further SEO improvements.
+Regular monitoring helps identify technical issues and opportunities for further SEO improvements.
 
 ![Google Search Performance Report](SearchPerformance.jpg)
 
-*Figure 10.7: Google Search Console performance report showing the initial search visibility metrics for Lovedigitals Importation Hub.*
+*Figure 10.7: Google Search Console performance report showing the initial search visibility metrics for LoveDigitals Importation Hub.*
 
-The captured three-month report showed zero clicks and zero impressions at the time of documentation. This provides an initial performance baseline for future monitoring.
+The captured three-month report showed zero clicks and zero impressions at the time of documentation.
+
+This represents the historical performance baseline from that report, not a statement about the website's current search performance.
+
+Continued monitoring will help evaluate changes in search visibility over time.
 
 ## 10.9 Application Maintenance
 
 Deploying a website is not the end of development.
 
-Lovedigitals Importation Hub requires ongoing maintenance to keep the application reliable, secure and functional.
+LoveDigitals Importation Hub requires ongoing maintenance to keep the application reliable, secure and functional.
 
 Important maintenance areas include:
 
@@ -211,6 +232,7 @@ Important maintenance areas include:
 - Testing responsive layouts.
 - Reviewing navigation and user experience.
 - Building and deploying frontend updates.
+- Verifying production API connectivity.
 
 ### 10.9.2 Backend Maintenance
 
@@ -220,6 +242,7 @@ Important maintenance areas include:
 - Updating dependencies.
 - Reviewing authentication and security.
 - Testing important application workflows.
+- Verifying backend service availability.
 
 ### 10.9.3 Database Maintenance
 
@@ -227,13 +250,14 @@ Important maintenance areas include:
 - Reviewing database performance.
 - Maintaining data integrity.
 - Reviewing database access permissions.
-- Maintaining appropriate backup and recovery procedures.
+- Monitoring database resource utilisation.
+- Maintaining backup and recovery procedures.
 
 ### 10.9.4 Payment and Wallet Maintenance
 
 Financial functionality requires particular attention.
 
-Maintenance activities should include:
+Maintenance activities include:
 
 - Reviewing payment verification behaviour.
 - Monitoring Paystack webhook processing.
@@ -241,6 +265,7 @@ Maintenance activities should include:
 - Checking refund records.
 - Maintaining transaction safeguards.
 - Investigating failed or unexpected payment operations.
+- Verifying the consistency of payment and order records.
 
 ### 10.9.5 Cloud Infrastructure Maintenance
 
@@ -256,6 +281,7 @@ Important areas include:
 - PM2 process status.
 - Application logs.
 - Infrastructure monitoring.
+- Deployment workflow execution.
 
 ### 10.9.6 SEO Maintenance
 
@@ -263,36 +289,67 @@ SEO maintenance includes:
 
 - Reviewing sitemap availability.
 - Checking robots.txt.
-- Monitoring Search Console.
+- Monitoring Google Search Console.
 - Reviewing indexing reports.
 - Improving page metadata.
 - Updating public website content.
+- Checking for broken public URLs.
 
-## 10.10 Backup and Recovery Considerations
+## 10.10 Database Backup and Recovery
 
-A production application needs an appropriate backup and recovery strategy.
+Protecting production data is an important part of maintaining a reliable application.
 
-For Lovedigitals Importation Hub, database backup arrangements, recovery procedures and configuration backups should remain part of ongoing operational maintenance.
+LoveDigitals Importation Hub uses MongoDB Atlas as its managed database platform.
 
-The ability to recover application data and restore services is important for protecting the platform against unexpected failures.
+Database backup and recovery arrangements have been configured to help protect application data against unexpected failures, accidental data loss and other operational incidents.
 
-## 10.11 Development and Deployment Improvements
+The backup and recovery strategy forms part of the application's ongoing database maintenance responsibilities.
 
-As the platform grows, I intend to continue improving the development and deployment workflow.
+Important considerations include:
 
-Potential improvements include:
+- Maintaining the configured database backup arrangements.
+- Monitoring backup availability and status.
+- Understanding the available recovery options.
+- Protecting database credentials and access permissions.
+- Maintaining data integrity during recovery operations.
+- Reviewing recovery procedures when infrastructure or database configurations change.
 
-- Automated testing.
-- Automated frontend and backend builds.
-- GitHub Actions integration.
-- Automated deployment workflows.
+The database contains important application information, including customer accounts, products, categories, carts, orders, wallet records, transactions, refunds and administrative data.
+
+Appropriate backup and recovery practices help protect this information and support service continuity.
+
+## 10.11 CI/CD and Deployment Improvements
+
+LoveDigitals Importation Hub uses GitHub Actions to automate important frontend and backend deployment operations.
+
+The project has two separate deployment workflows:
+
+| Workflow | Responsibility |
+|---|---|
+| Deploy LoveDigitals Frontend | Builds and deploys the production frontend |
+| Deploy LoveDigitals Backend | Updates the production backend and restarts its PM2 process |
+
+The frontend workflow automates dependency installation, production builds and deployment of generated frontend files to the frontend EC2 instance.
+
+The backend workflow connects to the backend EC2 instance, retrieves committed application updates and restarts the backend process using PM2.
+
+These workflows reduce dependence on repetitive manual deployment operations and provide execution logs and deployment status information.
+
+Further improvements may include:
+
+- Automated unit and integration testing.
+- More comprehensive deployment validation.
+- Automated rollback procedures.
+- Improved deployment health checks.
 - More detailed monitoring and alerting.
-- Improved backup automation.
-- Further infrastructure security reviews.
+- Expanded backup automation.
+- Additional infrastructure security reviews.
 
-These are areas for continued improvement and should not be interpreted as a claim that a fully automated CI/CD pipeline is already operational.
+These represent opportunities to strengthen the existing deployment automation rather than a claim that the current workflows already perform every listed operation.
 
-## 10.12 Important Note on Documentation and Source Versions
+For the infrastructure configuration and deployment workflow details, see Chapter 9: Deployment, AWS Infrastructure and CI/CD.
+
+## 10.12 Documentation and Source Version Considerations
 
 Some of the SEO improvements documented in this chapter were introduced during later production deployment work.
 
@@ -302,18 +359,31 @@ The original uploaded source-code ZIP represented an earlier version of the proj
 <title>frontend</title>
 ```
 
-The later live deployment improvements included the branded metadata, robots.txt, sitemap.xml and Google Search Console configuration.
+The later production improvements included:
+
+- Branded website metadata.
+- robots.txt.
+- sitemap.xml.
+- Google Search Console domain verification.
+- Sitemap submission.
+- Homepage URL inspection and indexing confirmation.
 
 This distinction is important when comparing the original source snapshot with the later production website.
 
+The production configuration and the original source archive should therefore be understood as representing different stages of the project's development.
+
 ## 10.13 Conclusion
 
-Improving search engine visibility and maintaining the production application are ongoing responsibilities.
+Improving search engine visibility and maintaining a production application are ongoing engineering responsibilities.
 
-By configuring metadata, robots.txt, an XML sitemap and Google Search Console, I established an initial technical SEO foundation for Lovedigitals Importation Hub.
+By configuring website metadata, robots.txt, an XML sitemap and Google Search Console, I established an initial technical SEO foundation for LoveDigitals Importation Hub.
 
-The project will continue to evolve through application maintenance, infrastructure improvements, security reviews and further search optimisation.
+The application also incorporates ongoing maintenance practices across frontend development, backend services, database management, payment operations and cloud infrastructure.
+
+Database backup and recovery arrangements contribute to protecting production data, while GitHub Actions provides automated deployment workflows for the frontend and backend.
+
+The project will continue to evolve through application maintenance, infrastructure improvements, security reviews, deployment enhancements and further search optimisation.
 
 ---
 
-← Previous: Deployment and AWS Infrastructure | Back to Main README | Back to Table of Contents
+← Previous: Deployment and AWS Infrastructure | [Back to Main README](../README.md) | [Back to Table of Contents](../README.md#documentation)
