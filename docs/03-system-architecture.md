@@ -1,13 +1,13 @@
 
 # Chapter 3: System Architecture and Technology Stack
 
-← Back to Main README
+[← Back to Main README](../README.md) | [← Previous: Business Requirements](02-business-requirements.md)
 
 ## 3.1 Introduction
 
-This chapter explains the overall architecture of Lovedigitals Importation Hub, the technologies used to build it and how the different components communicate.
+This chapter explains the overall architecture of LoveDigitals Importation Hub, the technologies used to build it and how the different components communicate.
 
-I designed the application using a client-server architecture, separating the frontend, backend and database responsibilities.
+I designed the application using a client-server architecture, separating frontend, backend and database responsibilities.
 
 This structure makes the application easier to maintain, troubleshoot and expand as new features are introduced.
 
@@ -15,56 +15,70 @@ This structure makes the application easier to maintain, troubleshoot and expand
 
 The application consists of the following major components:
 
-- Frontend application: Handles the user interface and customer interactions.
-- Backend application: Processes requests, applies business logic and communicates with external services.
-- Database: Stores application data and manages relationships between records.
-- External integrations: Support payments, authentication, email delivery and media storage.
-- Real-time communication: Supports messaging and live communication features.
-- Cloud infrastructure: Hosts and serves the production application.
+- **Frontend application:** Handles the user interface and customer interactions.
+- **Backend application:** Processes requests, applies business logic and communicates with external services.
+- **Database:** Stores application data and manages relationships between records.
+- **External integrations:** Support payments, authentication, email delivery and media storage.
+- **Real-time communication:** Supports messaging and live communication features.
+- **Cloud infrastructure:** Hosts and serves the production application.
 
 ### Architecture Overview
 
-```text
-                USERS
-                  |
-                  v
-         Lovedigitals Website
-            React + Vite
-                  |
-                  v
-           HTTPS / API
-                  |
-                  v
-          Nginx / Backend
-                  |
-                  v
-         Node.js + Express
-                  |
-    +-------------+-------------+
-    |             |             |
-    v             v             v
- MongoDB       Paystack      Cloudinary
- Atlas         Payments      Media Storage
-    |
-    v
-Application Data
+The following diagram illustrates the major components and their interactions.
 
-Additional Services:
-- Google OAuth
-- Email Services
-- Socket.IO
-- Datadog Monitoring
+```text
+                         USERS
+                           |
+                           v
+                  LOVE DIGITALS WEBSITE
+                      React + Vite
+                           |
+                           v
+                     HTTPS REQUESTS
+                           |
+                           v
+                 FRONTEND EC2 INSTANCE
+                       Nginx
+                           |
+                           |
+                  API / HTTPS REQUESTS
+                           |
+                           v
+                 BACKEND EC2 INSTANCE
+                  Node.js + Express
+                           |
+           +---------------+----------------+
+           |               |                |
+           v               v                v
+      MongoDB Atlas     Paystack        Cloudinary
+       Database         Payments       Media Storage
+           |
+           v
+     Application Data
+
+      ADDITIONAL INTEGRATIONS
+      - Google OAuth
+      - Email Services
+      - Socket.IO
+      - Datadog Monitoring
+
+      DEVELOPMENT AND DEPLOYMENT
+      - GitHub
+      - GitHub Actions
+      - AWS EC2
+      - PM2
+      - Nginx
 ```
 
+![LoveDigitals System Architecture](Architecture.PNG)
 
-![lovedigitals System Architecture](Architecture.PNG)
+*Figure 3.1: High-Level Architecture of LoveDigitals Importation Hub.*
 
-*Figure 3.1: High-Level Architecture of Lovedigitals Importation Hub.*
 ## 3.3 Frontend Technology Stack
 
-![lovedigitals Frontend](Home.jpeg)
+![LoveDigitals Frontend Application](Home.jpeg)
 
-*Figure 3.2: Lovedigitals Frontend Application.*
+*Figure 3.2: LoveDigitals Frontend Application.*
 
 The frontend is responsible for rendering the application interface and providing the interactions customers and administrators use.
 
@@ -108,7 +122,7 @@ Additional frontend dependencies include:
 
 ## 3.4 Backend Technology Stack
 
-![Laurelite Backend Server](Backend.jpg)
+![LoveDigitals Backend Server](Backend.jpg)
 
 *Figure 3.3: Backend Application Running on the Production Server.*
 
@@ -154,16 +168,17 @@ Other backend dependencies include:
 
 ## 3.5 Database Technology
 
-### MongoDB Atlas
+### 3.5.1 MongoDB Atlas
 
 I selected MongoDB as the application's database because it provides a flexible document-oriented structure suitable for the different data requirements of an e-commerce platform.
 
 The application uses MongoDB Atlas as its managed database service.
+
 ![MongoDB Atlas](Mongodb.JPG)
 
-*Figure 3.2: MongoDB Atlas Database Infrastructure.*
+*Figure 3.4: MongoDB Atlas Database Infrastructure.*
 
-### Mongoose Data Models
+### 3.5.2 Mongoose Data Models
 
 Mongoose models define how important application records are stored and validated.
 
@@ -190,6 +205,7 @@ The detailed database design is covered in Chapter 6.
 The platform uses external services to support functionality that would otherwise require additional infrastructure.
 
 ### 3.6.1 Paystack
+
 ![Paystack Integration](Paystack.JPG)
 
 *Figure 3.5: Paystack Payment Integration.*
@@ -199,9 +215,11 @@ Paystack handles online payment processing.
 The integration supports order payments, wallet funding, payment verification and supported refund operations.
 
 ### 3.6.2 Cloudinary
+
 ![Cloudinary Media Storage](Cloudinary.JPG)
 
 *Figure 3.6: Cloudinary Media Management and Storage.*
+
 Cloudinary provides cloud-based image and media storage for the application.
 
 ### 3.6.3 Google OAuth
@@ -209,6 +227,7 @@ Cloudinary provides cloud-based image and media storage for the application.
 ![Google OAuth](Google-cloud.JPG)
 
 *Figure 3.7: Google Authentication Configuration.*
+
 Google authentication allows customers to sign in using their Google accounts.
 
 ### 3.6.4 Email Services
@@ -245,15 +264,18 @@ The frontend uses Socket.IO Client to communicate with the backend in real time.
 
 The production application is hosted on Amazon Web Services.
 
-The infrastructure includes:
+The infrastructure includes the following technologies.
 
 ### 3.8.1 Amazon EC2
+
 ![AWS EC2 Infrastructure](EC2.JPG)
 
-*Figure 3.3: Amazon EC2 Instances Hosting the Frontend and Backend Applications.*
+*Figure 3.9: Amazon EC2 Instances Hosting the Frontend and Backend Applications.*
+
 Amazon EC2 provides the virtual server environments used to host the frontend and backend applications.
 
 ### 3.8.2 Amazon VPC
+
 ![AWS VPC](VPC.jpg)
 
 *Figure 3.10: AWS Virtual Private Cloud Configuration.*
@@ -261,6 +283,7 @@ Amazon EC2 provides the virtual server environments used to host the frontend an
 A Virtual Private Cloud provides the network environment in which the EC2 instances operate.
 
 ### 3.8.3 Security Groups
+
 ![AWS Security Groups](Security.jpg)
 
 *Figure 3.11: AWS Security Group Network Access Configuration.*
@@ -272,6 +295,7 @@ Security Groups control network traffic allowed to reach the cloud instances.
 Ubuntu is used as the server operating system.
 
 ### 3.8.5 Nginx
+
 ![Nginx Configuration](Nginx.jpg)
 
 *Figure 3.12: Nginx Web Server and Reverse Proxy Configuration.*
@@ -283,6 +307,7 @@ Nginx handles frontend static file delivery and backend reverse proxy configurat
 ![PM2 Process Management](PM2.jpg)
 
 *Figure 3.13: PM2 Backend Process Management.*
+
 PM2 manages the Node.js backend process and supports process monitoring and restarts.
 
 ### 3.8.7 Certbot and Let's Encrypt
@@ -313,9 +338,11 @@ The following tools supported the development process:
 | Datadog | Application and infrastructure monitoring |
 
 ## 3.10 Monitoring and Operational Visibility
+
 ![Datadog Monitoring](Datadog.JPG)
 
-*Figure 3.4: Application and Infrastructure Monitoring with Datadog.*
+*Figure 3.15: Application and Infrastructure Monitoring with Datadog.*
+
 Datadog was used during the monitoring setup to collect application and infrastructure metrics and logs.
 
 Slack and email alert integrations were also configured to support operational notifications.
@@ -356,9 +383,8 @@ The system architecture brings together frontend engineering, backend developmen
 
 Each technology was selected to support a specific responsibility within the application.
 
-Understanding how these components work together is important when maintaining, troubleshooting or extending Lovedigitals Importation Hub.
+Understanding how these components work together is important when maintaining, troubleshooting or extending LoveDigitals Importation Hub.
 
 ---
 
-← Previous: Business Requirements | Back to Main README | Next: Frontend Architecture →
-
+[← Previous: Business Requirements](02-business-requirements.md) | [Back to Main README](../README.md) | [Next: Frontend Architecture](04-frontend-architecture.md)
