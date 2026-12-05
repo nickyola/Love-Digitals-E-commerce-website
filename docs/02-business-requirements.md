@@ -4,7 +4,7 @@ Chapter 2: Business Requirements and Functional Features
 
 2.1 Introduction
 
-This chapter describes the business requirements and functional features that guided the development of Laurelite Importation Hub.
+This chapter describes the business requirements and functional features that guided the development of Lovedigitals Importation Hub.
 
 Before building the application, I needed to identify what the platform should achieve, who would use it and what functionality would make the shopping experience practical.
 
@@ -57,9 +57,9 @@ Customers can:
 * Explore featured products.
 
 
-![Product Catalogue](Products.JPG)
+![Product Catalogue](Products.jpeg)
 
-*Figure 2.1: Laurelite Product Catalogue and Featured Product Listings.*
+*Figure 2.1: Lovedigitals Product Catalogue and Featured Product Listings.*
 
 2.3.3 Shopping Cart
 
@@ -71,7 +71,7 @@ The shopping cart allows customers to:
 * Remove products.
 * Review cart totals before checkout.
 
-![Laurelite Shopping Cart](Cart.jpg.JPG)
+![lovedigitals Shopping Cart](Cart.jpeg)
 
 *Figure 2.2: Customer Shopping Cart and Order Summary.*
 
@@ -146,11 +146,11 @@ Administrative product operations include:
 * Managing product availability.
 * Managing product categories.
 
-![Add Product Interface](Add-product.JPG)
+![Add Product Interface](Add-products.jpeg)
 
 *Figure 2.3: Administrative Product Creation Interface.*
 
-![Category Management](Category.JPG)
+![Category Management](Category.jpeg)
 
 *Figure 2.4: Administrative Category Management Interface.*
 
@@ -159,7 +159,7 @@ Administrative product operations include:
 
 Administrators can access customer management functionality and view relevant customer information.
 
-![Customer Directory](Customers.JPG)
+![Customer Directory](Customers.jpeg)
 
 *Figure 2.5: Administrative Customer Directory.*
 2.4.4 Order Management
@@ -189,7 +189,7 @@ Administrative wallet functionality includes:
 
 The administrative system includes reporting functionality and activity records to support operational oversight.
 
-![Administrative Activity Logs](Activity.JPG)
+![Administrative Activity Logs](Activity.jpeg)
 
 *Figure 2.6: Administrative Activity Logs and Operational Records.*
 
@@ -197,7 +197,7 @@ The administrative system includes reporting functionality and activity records 
 
 Administrators can access customer support management and store configuration functionality.
 
-![Store Settings](Settings.JPG)
+![Store Settings](Settings.jpeg)
 
 *Figure 2.7: Administrative Store Settings and Configuration.*
 
@@ -273,7 +273,7 @@ The application should support modern browsers and commonly used devices.
 
 2.8 Summary
 
-The business requirements established the direction for the development of Laurelite Importation Hub.
+The business requirements established the direction for the development of Lovedigitals Importation Hub.
 
 They helped define the customer experience, administrative functionality, payment infrastructure and technical expectations of the platform.
 
