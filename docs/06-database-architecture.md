@@ -1,11 +1,11 @@
 
 # Chapter 6: Database Architecture and Data Models
 
-[← Back to Main README](../README.md)
+[← Back to Main README](../README.md) | [← Previous: Backend Architecture](05-backend-architecture.md)
 
 ## 6.1 Introduction
 
-The database is one of the most important parts of Lovedigitals Importation Hub because it stores and manages the information required by the application.
+The database is one of the most important parts of LoveDigitals Importation Hub because it stores and manages the information required by the application.
 
 I used MongoDB with Mongoose to design the database structure and manage application records.
 
@@ -15,13 +15,13 @@ My goal was to organise the data in a way that supports the application's curren
 
 ## 6.2 Database Technology
 
-### MongoDB
+### 6.2.1 MongoDB
 
 MongoDB is a NoSQL document-oriented database that stores information in flexible document structures.
 
 I selected MongoDB because its document model works well with the different data structures required by an e-commerce application.
 
-### Mongoose
+### 6.2.2 Mongoose
 
 Mongoose provides the object data modelling layer between the Node.js backend and MongoDB.
 
@@ -55,7 +55,7 @@ The application contains 13 main Mongoose models.
 
 ![MongoDB Mongoose Models](Models.JPG)
 
-*Figure 6.2: Backend models directory showing the Mongoose model files used by Laurelite Importation Hub.*
+*Figure 6.2: Backend models directory showing the Mongoose model files used by LoveDigitals Importation Hub.*
 
 ## 6.4 User Model
 
@@ -446,7 +446,7 @@ These areas represent future development opportunities rather than existing dedi
 
 ## 6.20 Conclusion
 
-The database architecture provides the foundation for the major operations of Lovedigitals Importation Hub.
+The database architecture provides the foundation for the major operations of LoveDigitals Importation Hub.
 
 By organising application information into dedicated Mongoose models, I created a structured approach to managing customers, products, orders, wallets, payments, refunds and administrative operations.
 
@@ -454,4 +454,4 @@ The database design also provides room for future expansion as the business and 
 
 ---
 
-[← Previous: Backend Architecture](05-backend-architecture.md) | [Back to Main README](../README.md) | [Next: Authentication and Security →](07-authentication-and-security.md)
+[← Previous: Backend Architecture](05-backend-architecture.md) | [Back to Main README](../README.md) | [Next: Authentication and Security](07-authentication-and-security.md)
