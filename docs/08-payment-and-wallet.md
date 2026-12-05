@@ -5,7 +5,7 @@
 
 ## 8.1 Introduction
 
-Payment processing is one of the most important components of Laurelite Importation Hub.
+Payment processing is one of the most important components of Lovedigitals Importation Hub.
 
 I wanted customers to have a reliable way to pay for orders, fund their wallets, monitor transactions and receive refunds where applicable.
 
