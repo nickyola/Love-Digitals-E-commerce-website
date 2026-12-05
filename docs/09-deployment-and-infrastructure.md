@@ -5,7 +5,7 @@
 
 ## 9.1 Introduction
 
-Deploying Laurelite Importation Hub was an important part of the development process.
+Deploying Lovedigitals Importation Hub was an important part of the development process.
 
 After building the frontend and backend locally, I needed to configure a production environment where customers could access the application online.
 
@@ -54,9 +54,9 @@ The production environment consists of two EC2 instances:
 
 The frontend instance serves the React application, while the backend instance runs the Node.js and Express API.
 
-![Laurelite AWS Deployment Architecture](Architecture.PNG)
+![lovedigitals AWS Deployment Architecture](Architecture.PNG)
 
-*Figure 9.1: High-level architecture of Laurelite Importation Hub, showing the frontend and backend infrastructure, application services, database and external integrations.*
+*Figure 9.1: High-level architecture of Lovedigitals Importation Hub, showing the frontend and backend infrastructure, application services, database and external integrations.*
 
 ## 9.4 Virtual Private Cloud and Network Configuration
 
@@ -66,7 +66,7 @@ The VPC provides the network boundary within which the EC2 resources operate.
 
 ![AWS VPC Configuration](VPC.jpg)
 
-*Figure 9.2: AWS VPC configuration for the Laurelite production environment.*
+*Figure 9.2: AWS VPC configuration for the Lovedigitals production environment.*
 
 ### Security Groups
 
@@ -118,13 +118,13 @@ This ensures that the deployed application communicates with the production back
 The production frontend files were deployed to the following server directories during deployment:
 
 ```text
-/var/www/laurelite-frontend
+/var/www/lovedigitals-frontend
 ```
 
 and:
 
 ```text
-/var/www/laurelite
+/var/www/lovedigitals
 ```
 
 ![Frontend EC2 Server](Frontend.jpg)
@@ -152,7 +152,7 @@ The backend runs separately on its own AWS EC2 instance.
 The production backend project directory is:
 
 ```text
-~/laurelite-backend/Laurelite-importation-hub/laurelite-importhub-backend
+~/lovedigitals-backend/lovedigitals-importation-hub/lovedigitals-importhub-backend
 ```
 
 The application runs on the configured Node.js environment and uses port:
@@ -186,7 +186,7 @@ I used PM2 to manage the Node.js backend process.
 
 The production process is named:
 
-`laurelite-backend`
+`Lovedigitals-backend`
 
 PM2 helps keep the backend running and provides commands for checking application status, viewing logs and restarting the process.
 
@@ -194,7 +194,7 @@ PM2 helps keep the backend running and provides commands for checking applicatio
 
 ![PM2 Backend Process Monitoring](PM2.jpg)
 
-*Figure 9.7: PM2 process monitoring dashboard for the Laurelite backend application.*
+*Figure 9.7: PM2 process monitoring dashboard for the Lovedigitals backend application.*
 
 ### Useful PM2 Commands
 
@@ -213,13 +213,13 @@ pm2 status
 View backend logs:
 
 ```bash
-pm2 logs laurelite-backend
+pm2 logs Lovedigitals-backend
 ```
 
 Restart the backend:
 
 ```bash
-pm2 restart laurelite-backend
+pm2 restart Lovedigitals-backend
 ```
 
 Save the current process list:
@@ -249,7 +249,7 @@ This allows customers to access the website through the main domain while the fr
 
 *Figure 9.8: Namecheap Advanced DNS host records used in domain configuration and management.*
 
-*Figure 9.8: Namecheap domain management dashboard used to manage the Laurelite website domain.*
+*Figure 9.8: Namecheap domain management dashboard used to manage the Lovedigitals website domain.*
 
 ## 9.9 HTTPS and SSL Configuration
 
@@ -383,7 +383,7 @@ The production environment can be summarised as follows:
 
 ## 9.16 Conclusion
 
-Deploying Laurelite Importation Hub on AWS was an important milestone in the project.
+Deploying Lovedigitals Importation Hub on AWS was an important milestone in the project.
 
 I worked across cloud infrastructure, server configuration, frontend deployment, backend process management, domain configuration, HTTPS and production troubleshooting.
 
