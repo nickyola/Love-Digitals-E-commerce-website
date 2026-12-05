@@ -1,11 +1,11 @@
 
 # Chapter 4: Frontend Architecture, UI and Responsive Design
 
-[← Back to Main README](../README.md)
+[← Back to Main README](../README.md) | [← Previous: System Architecture](03-system-architecture.md)
 
 ## 4.1 Introduction
 
-The frontend is the part of Lovedigitals  Importation Hub that customers and administrators interact with directly.
+The frontend is the part of LoveDigitals Importation Hub that customers and administrators interact with directly.
 
 I developed the frontend using React and Vite, with a component-based structure that makes the application easier to organise, maintain and expand.
 
@@ -15,13 +15,13 @@ The frontend communicates with the backend API to retrieve information, authenti
 
 ### 4.1.1 Frontend Application Preview
 
-![lovedigitals Homepage](Home.jpeg)
+![LoveDigitals Homepage](Home.jpeg)
 
-*Figure 4.1: Lovedigitals Importation Hub desktop homepage.*
+*Figure 4.1: LoveDigitals Importation Hub desktop homepage.*
 
-![lovedigitals Mobile Homepage](Mobile.jpeg)
+![LoveDigitals Mobile Homepage](Mobile.jpeg)
 
-*Figure 4.2: Responsive mobile view of the Lovedigitals website.*
+*Figure 4.2: Responsive mobile view of the LoveDigitals website.*
 
 ## 4.2 Frontend Technology Stack
 
@@ -44,8 +44,6 @@ The frontend uses the following technologies and libraries:
 
 The following logos represent some of the core technologies used in the application.
 
-<div align="center">
-
 ![React Logo](React.svg.png)
 
 *Figure 4.3: React JavaScript library.*
@@ -61,8 +59,6 @@ The following logos represent some of the core technologies used in the applicat
 ![Express.js Logo](Express.svg.png)
 
 *Figure 4.6: Express.js backend framework.*
-
-</div>
 
 ## 4.3 Frontend Project Structure
 
@@ -116,7 +112,7 @@ The styles directory contains styling resources used by the frontend.
 
 ## 4.4 Application Entry Point and Providers
 
-The application starts from main.jsx and renders the main React application.
+The application starts from `main.jsx` and renders the main React application.
 
 The frontend uses shared providers to make important functionality available across the application.
 
@@ -218,7 +214,7 @@ This helps maintain consistency between the product pages, cart interface and ot
 
 ### 4.7.1 Shopping Cart Interface
 
-![lovedigitals Shopping Cart](Cart.jpeg)
+![LoveDigitals Shopping Cart](Cart.jpeg)
 
 *Figure 4.7: Shopping cart interface showing selected products and order summary.*
 
@@ -226,7 +222,7 @@ This helps maintain consistency between the product pages, cart interface and ot
 
 The application uses route protection to restrict access to selected sections.
 
-The PrivateRoute implementation checks authentication requirements before allowing access to protected pages.
+The `PrivateRoute` implementation checks authentication requirements before allowing access to protected pages.
 
 Administrative access is further restricted through administrator-specific checks, including the `adminOnly` condition.
 
@@ -234,7 +230,7 @@ This provides frontend navigation control, while the backend also performs its o
 
 ### 4.8.1 Administrative Interface
 
-![lovedigitals Admin Dashboard](Admin.jpeg)
+![LoveDigitals Admin Dashboard](Admin.jpeg)
 
 *Figure 4.8: Administrative dashboard for managing the e-commerce application.*
 
@@ -274,9 +270,9 @@ The responsive implementation was an important part of the frontend development 
 
 ### 4.11.1 Mobile Responsiveness
 
-![lovedigitals Mobile Responsive Design](Mobile.jpeg)
+![LoveDigitals Mobile Responsive Design](Mobile.jpeg)
 
-*Figure 4.9: Mobile-responsive presentation of Lovedigitals Importation Hub.*
+*Figure 4.9: Mobile-responsive presentation of LoveDigitals Importation Hub.*
 
 ## 4.12 Production Build and Frontend Deployment
 
@@ -310,7 +306,7 @@ These decisions make it easier to maintain the existing application and introduc
 
 ## 4.14 Conclusion
 
-The frontend is an important part of the Lovedigitals Importation Hub experience.
+The frontend is an important part of the LoveDigitals Importation Hub experience.
 
 Using React, Vite, shared contexts, reusable components and responsive CSS, I developed an interface that connects customers and administrators to the application's backend functionality.
 
@@ -318,4 +314,4 @@ The frontend architecture also provides a foundation for continued improvements 
 
 ---
 
-[← Previous: System Architecture](03-system-architecture.md) | [Back to Main README](../README.md) | [Next: Backend Architecture →](05-backend-architecture.md)
+[← Previous: System Architecture](03-system-architecture.md) | [Back to Main README](../README.md) | [Next: Backend Architecture](05-backend-architecture.md)
