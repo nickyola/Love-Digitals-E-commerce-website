@@ -5,7 +5,7 @@
 
 ## 7.1 Introduction
 
-Security is an important part of Laurelite Importation Hub because the application handles customer accounts, personal information, orders, payments and wallet transactions.
+Security is an important part of Lovedigitals Importation Hub because the application handles customer accounts, personal information, orders, payments and wallet transactions.
 
 I implemented an authentication and authorisation system to control access to the application and protect restricted operations.
 
