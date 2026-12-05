@@ -1,5 +1,5 @@
 
-# Laurelite Importation Hub
+# LoveDigitals Importation Hub
 
 <p align="center">
   <strong>A modern, responsive e-commerce platform built to make online shopping easier and more accessible.</strong>
@@ -52,7 +52,7 @@
 
 ## Project Overview
 
-Laurelite Importation Hub is a full-stack e-commerce platform I designed and developed to provide customers with a convenient way to discover products, shop online, manage their orders and make payments.
+Lovedigitals Importation Hub is a full-stack e-commerce platform I designed and developed to provide customers with a convenient way to discover products, shop online, manage their orders and make payments.
 
 The platform combines a retail shopping experience with the foundation for a broader multi-vendor marketplace.
 
@@ -266,7 +266,7 @@ The platform uses a combination of frontend, backend, database, cloud and third-
 
 ## System Architecture
 
-Laurelite Importation Hub follows a client-server architecture in which the frontend communicates with the backend through API requests.
+Lovedigitals Importation Hub follows a client-server architecture in which the frontend communicates with the backend through API requests.
 
 ### Architecture Components
 
@@ -354,7 +354,7 @@ Git and GitHub are used for source control and tracking development changes. A f
 
 ## Security
 
-Security considerations were incorporated throughout the development of Laurelite Importation Hub.
+Security considerations were incorporated throughout the development of Lovedigitals Importation Hub.
 
 Some of the implemented measures include:
 
@@ -379,7 +379,7 @@ Security remains an ongoing responsibility as the platform evolves and additiona
 
 ## Project Documentation
 
-The technical documentation for Laurelite Importation Hub is organised into ten chapters.
+The technical documentation for Lovedigitals Importation Hub is organized into ten chapters.
 
 Each chapter covers a specific part of the planning, architecture, implementation, deployment or maintenance process.
 
@@ -416,7 +416,7 @@ Each chapter covers a specific part of the planning, architecture, implementatio
 
 ## Future Development
 
-Laurelite Importation Hub is designed with room for further expansion.
+Lovedigitals Importation Hub is designed with room for further expansion.
 
 Some of the areas I intend to develop include:
 
@@ -430,7 +430,7 @@ Some of the areas I intend to develop include:
 
 ### China Sourcing and Preorder Marketplace
 
-One of the broader business goals behind Laurelite Importation Hub is to make shopping from China easier for Nigerians.
+One of the broader business goals behind Lovedigitals Importation Hub is to make shopping from China easier for Nigerians.
 
 The long-term vision includes:
 
@@ -439,7 +439,7 @@ The long-term vision includes:
 - Access to product sourcing opportunities at competitive prices.
 - A more convenient process for Nigerians who want to purchase products from Chinese marketplaces.
 
-These are future development areas, not features being presented as fully operational in the current release.
+
 
 [↑ Back to Table of Contents](#table-of-contents)
 
@@ -451,7 +451,7 @@ Explore the deployed application:
 
 <p align="center">
   <a href="https://lovedigitals.online">
-    <strong>🌐 Visit Laurelite Importation Hub</strong>
+    <strong>🌐 Visit Lovedigitals Importation Hub</strong>
   </a>
 </p>
 
@@ -464,7 +464,7 @@ Explore the deployed application:
 
 ## Author's Note
 
-Building Laurelite Importation Hub has been a major part of my growth as a developer.
+Building Lovedigitals Importation Hub has been a major part of my growth as a developer/devOps.
 
 From designing the interface and building the backend to integrating payments, configuring AWS infrastructure, deploying the application and troubleshooting production issues, every stage taught me something new.
 
@@ -481,7 +481,7 @@ And most importantly, it reminds me that I can take an idea, commit to it and bu
 ---
 
 <p align="center">
-  <strong>Laurelite Importation Hub</strong>
+  <strong>lovedigitals Importation Hub</strong>
 </p>
 
 <p align="center">
