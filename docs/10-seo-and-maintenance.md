@@ -5,7 +5,7 @@
 
 ## 10.1 Introduction
 
-After deploying Laurelite Importation Hub, I also worked on improving the website’s search engine visibility.
+After deploying Lovedigitals Importation Hub, I also worked on improving the website’s search engine visibility.
 
 Having a live website is important, but I wanted to make sure search engines could discover and understand the website’s public pages.
 
@@ -15,7 +15,7 @@ This chapter documents the SEO improvements, metadata configuration, sitemap, ro
 
 Search Engine Optimisation (SEO) involves improving a website’s structure and content so that search engines can understand and potentially display its pages in search results.
 
-For Laurelite Importation Hub, I focused on the technical SEO configuration of the production website.
+For Lovedigitals Importation Hub, I focused on the technical SEO configuration of the production website.
 
 The improvements included:
 
@@ -38,7 +38,7 @@ I updated the website’s HTML metadata to give search engines and social platfo
 The configured website title is:
 
 ```html
-<title>Laurelite Importation Hub | Quality Products Online</title>
+<title>lovedigitals Importation Hub | Quality Products Online</title>
 ```
 
 This provides a branded title instead of the default development title.
@@ -63,7 +63,7 @@ Canonical metadata was added to identify the preferred URL for the homepage.
 
 Open Graph metadata was included to improve how website information is presented when shared on supported social platforms.
 
-![Laurelite SEO Metadata Configuration](SEOMetadata.jpg)
+![lovedigitals SEO Metadata Configuration](SEOMetadata.jpg)
 
 *Figure 10.1: Production HTML metadata configuration showing the website title, meta description, crawler directives, canonical URL and Open Graph metadata.*
 
@@ -85,7 +85,7 @@ https://lovedigitals.online/robots.txt
 
 This configuration allows crawlers to access the website’s public pages and provides the sitemap location.
 
-![Laurelite Robots.txt Configuration](Robots.jpg)
+![lovedigitals Robots.txt Configuration](Robots.jpg)
 
 *Figure 10.2: Production robots.txt file containing crawler directives and the sitemap URL.*
 
@@ -110,7 +110,7 @@ The sitemap helps search engines discover the public URLs included in it.
 
 Submitting a sitemap does not guarantee that every URL will be indexed, but it provides search engines with a structured list of pages to discover.
 
-![Laurelite XML Sitemap](Sitemap.jpg)
+![lovedigitals XML Sitemap](Sitemap.jpg)
 
 *Figure 10.3: Production XML sitemap containing the public URLs submitted for search engine discovery.*
 
@@ -152,7 +152,7 @@ The inspection also showed that the page is served over HTTPS.
 
 ![Google Search Console URL Inspection](URLInspection.jpg)
 
-*Figure 10.6: Google Search Console confirming that the Laurelite Importation Hub homepage is indexed and eligible to appear in Google Search results.*
+*Figure 10.6: Google Search Console confirming that the Lovedigitals Importation Hub homepage is indexed and eligible to appear in Google Search results.*
 
 This confirms that the homepage has been indexed. However, indexing does not guarantee a particular search ranking or continuous visibility in search results.
 
@@ -192,7 +192,7 @@ Regular monitoring helps identify areas that need further SEO improvements.
 
 ![Google Search Performance Report](SearchPerformance.jpg)
 
-*Figure 10.7: Google Search Console performance report showing the initial search visibility metrics for Laurelite Importation Hub.*
+*Figure 10.7: Google Search Console performance report showing the initial search visibility metrics for Lovedigitals Importation Hub.*
 
 The captured three-month report showed zero clicks and zero impressions at the time of documentation. This provides an initial performance baseline for future monitoring.
 
@@ -200,7 +200,7 @@ The captured three-month report showed zero clicks and zero impressions at the t
 
 Deploying a website is not the end of development.
 
-Laurelite Importation Hub requires ongoing maintenance to keep the application reliable, secure and functional.
+Lovedigitals Importation Hub requires ongoing maintenance to keep the application reliable, secure and functional.
 
 Important maintenance areas include:
 
@@ -272,7 +272,7 @@ SEO maintenance includes:
 
 A production application needs an appropriate backup and recovery strategy.
 
-For Laurelite Importation Hub, database backup arrangements, recovery procedures and configuration backups should remain part of ongoing operational maintenance.
+For Lovedigitals Importation Hub, database backup arrangements, recovery procedures and configuration backups should remain part of ongoing operational maintenance.
 
 The ability to recover application data and restore services is important for protecting the platform against unexpected failures.
 
@@ -310,7 +310,7 @@ This distinction is important when comparing the original source snapshot with t
 
 Improving search engine visibility and maintaining the production application are ongoing responsibilities.
 
-By configuring metadata, robots.txt, an XML sitemap and Google Search Console, I established an initial technical SEO foundation for Laurelite Importation Hub.
+By configuring metadata, robots.txt, an XML sitemap and Google Search Console, I established an initial technical SEO foundation for Lovedigitals Importation Hub.
 
 The project will continue to evolve through application maintenance, infrastructure improvements, security reviews and further search optimisation.
 
