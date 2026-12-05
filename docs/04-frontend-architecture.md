@@ -5,7 +5,7 @@
 
 ## 4.1 Introduction
 
-The frontend is the part of Laurelite Importation Hub that customers and administrators interact with directly.
+The frontend is the part of Lovedigitals  Importation Hub that customers and administrators interact with directly.
 
 I developed the frontend using React and Vite, with a component-based structure that makes the application easier to organise, maintain and expand.
 
@@ -15,13 +15,13 @@ The frontend communicates with the backend API to retrieve information, authenti
 
 ### 4.1.1 Frontend Application Preview
 
-![Laurelite Homepage](Home.jpg.JPG)
+![lovedigitals Homepage](Home.jpeg)
 
-*Figure 4.1: Laurelite Importation Hub desktop homepage.*
+*Figure 4.1: Lovedigitals Importation Hub desktop homepage.*
 
-![Laurelite Mobile Homepage](Mobile.jpg.JPG)
+![lovedigitals Mobile Homepage](Mobile.jpeg)
 
-*Figure 4.2: Responsive mobile view of the Laurelite website.*
+*Figure 4.2: Responsive mobile view of the Lovedigitals website.*
 
 ## 4.2 Frontend Technology Stack
 
@@ -218,7 +218,7 @@ This helps maintain consistency between the product pages, cart interface and ot
 
 ### 4.7.1 Shopping Cart Interface
 
-![Laurelite Shopping Cart](Cart.jpg.JPG)
+![lovedigitals Shopping Cart](Cart.jpeg)
 
 *Figure 4.7: Shopping cart interface showing selected products and order summary.*
 
@@ -234,7 +234,7 @@ This provides frontend navigation control, while the backend also performs its o
 
 ### 4.8.1 Administrative Interface
 
-![Laurelite Admin Dashboard](Admin.jpg.JPG)
+![lovedigitals Admin Dashboard](Admin.jpeg)
 
 *Figure 4.8: Administrative dashboard for managing the e-commerce application.*
 
@@ -274,9 +274,9 @@ The responsive implementation was an important part of the frontend development 
 
 ### 4.11.1 Mobile Responsiveness
 
-![Laurelite Mobile Responsive Design](Mobile.jpg.JPG)
+![lovedigitals Mobile Responsive Design](Mobile.jpeg)
 
-*Figure 4.9: Mobile-responsive presentation of Laurelite Importation Hub.*
+*Figure 4.9: Mobile-responsive presentation of Lovedigitals Importation Hub.*
 
 ## 4.12 Production Build and Frontend Deployment
 
@@ -310,7 +310,7 @@ These decisions make it easier to maintain the existing application and introduc
 
 ## 4.14 Conclusion
 
-The frontend is an important part of the Laurelite Importation Hub experience.
+The frontend is an important part of the Lovedigitals Importation Hub experience.
 
 Using React, Vite, shared contexts, reusable components and responsive CSS, I developed an interface that connects customers and administrators to the application's backend functionality.
 
